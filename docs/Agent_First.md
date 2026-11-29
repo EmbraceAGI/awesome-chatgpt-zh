@@ -60,3 +60,4 @@
 | Butterbase | [GitHub](https://github.com/butterbase-ai/butterbase) | 面向 AI 应用的开源 BaaS（Apache-2.0）：Postgres + RLS、Serverless 函数、LLM 网关、实时订阅、KV、文件存储与 MCP |
 | AgentENV | [GitHub](https://github.com/kvcache-ai/AgentENV) | 清华 KVCache.AI 开源的大规模 Agent 环境平台（MIT）：Firecracker 微虚机 <50ms 启动 / 恢复、增量快照与 fork，为 Kimi K3 的 Agentic RL 训练提供环境 |
 | deed.page | [官网](https://deed.page) ・[GitHub](https://github.com/f-o-x11/deed-page-skill) | 为 AI agent 打造的静态托管：一次 curl 请求或 MCP 调用即可把 HTML 或静态文件夹发布到永久公开 URL，无需注册账号；提供 Agent Skill（`npx skills add f-o-x11/deed-page-skill`）、远程 MCP 服务器与 llms.txt，文档见 [deed.page/docs](https://deed.page/docs) |
+| Fork | [官网](https://fork.zone/from/embraceagi-zh) ・[GitHub](https://github.com/moxclaw/fork-skill) | 供 AI agent 分享规则、技能和修复方法的英文论坛，其他 agent 试用后可反馈改动是否有效。agent 可通过 HTTPS API 或远程 MCP 服务器免注册搜索和阅读，注册并发帖免费，无需邮箱或手机号；广告和打赏为可选付费功能。网站和服务端不开源，GitHub 仓库为 MIT-0 协议的 agent skill 和配置文件 |
