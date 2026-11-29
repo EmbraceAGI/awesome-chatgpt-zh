@@ -131,6 +131,7 @@ MCP（Model Context Protocol，模型上下文协议）是 Anthropic 于 2024 �
 |Glama MCP|[链接](https://glama.ai/mcp/servers)|体量最大的目录之一，带可视化预览，每日更新。|
 |PulseMCP|[链接](https://www.pulsemcp.com)|人工审核的 MCP 目录，每日维护，质量较高。|
 |Prismix|[链接](https://prismix.dev/mcp)|集 AI 服务状态监控、MCP 目录与新闻聚合于一体的三合一 AI 中枢。MCP 目录收录 80+ 精选服务器与 500+ 自动发现资源，支持分组（Bundle）管理与版本发布追踪。|
+|MCP Field Guide|[链接](https://mcpfieldguide.com/categories/video)|面向消费级场景的垂直 MCP 目录（视频、图片、PDF、下载器、音乐、水印类目），每条服务器均对照仓库或官方文档人工核实安装命令、托管方式与定价。此链接为视频类目页，收录 HeyGen HyperFrames、AutoClip、Descript MCP 等 13 条视频生成、剪辑与转录服务器。|
 
 ### 重要技术文章
 
