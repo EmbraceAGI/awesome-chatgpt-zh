@@ -54,3 +54,4 @@
 | 硅基流动 SiliconFlow | [链接](https://siliconflow.cn/) | 国内模型推理云，开源模型 API 价格低，部分模型免费 |
 | Amazon Bedrock | [链接](https://aws.amazon.com/bedrock/) | AWS 托管的 Claude 等模型，Claude Code 原生支持 |
 | Google Vertex AI | [链接](https://cloud.google.com/vertex-ai) | Google Cloud 托管的 Gemini 与 Claude 模型，Claude Code 原生支持 |
+| unbottled.ai | [链接](https://unbottled.ai/?utm_source=github&utm_medium=awesome-list&utm_campaign=embraceagi-awesome-chatgpt-zh) | 开源、可自托管的多模型平台，一个 base URL 同时兼容 OpenAI（Chat Completions、Responses）与 Anthropic Messages，Claude Code、Codex 改 base URL 即可使用；100+ 对话模型，含去拒答与无审查模型，另有图像、视频、音乐、语音接口 |
