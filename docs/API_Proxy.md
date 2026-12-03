@@ -54,3 +54,4 @@
 | 硅基流动 SiliconFlow | [链接](https://siliconflow.cn/) | 国内模型推理云，开源模型 API 价格低，部分模型免费 |
 | Amazon Bedrock | [链接](https://aws.amazon.com/bedrock/) | AWS 托管的 Claude 等模型，Claude Code 原生支持 |
 | Google Vertex AI | [链接](https://cloud.google.com/vertex-ai) | Google Cloud 托管的 Gemini 与 Claude 模型，Claude Code 原生支持 |
+| Brocoding | [链接](https://brocod.ing/) | OpenAI 兼容的按量计费网关，一个 Key 调用 Claude、GPT、Gemini、DeepSeek 等约 20 个模型，提供一键配置 Claude Code / Codex 的安装脚本 |
