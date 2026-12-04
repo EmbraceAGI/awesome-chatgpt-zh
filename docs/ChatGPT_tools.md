@@ -52,6 +52,7 @@
 
 | 名称 | 链接 | 简介 |
 |------|------|------|
+| Okroh | [链接](https://okroh.com) | 私密 AI 聊天应用（Mac / Windows）：可与 Claude、GPT 等模型对话，聊天记录和记忆加密保存在本机，消息发出前会替换其中的个人信息。 |
 | AI Chat Folders | [链接](https://chromewebstore.google.com/detail/ai-chat-folders/heojnnoccgjlcllhgiijhncnmjccbihe) | Chrome 扩展：为 AI 对话提供本地文件夹、置顶、搜索与 Markdown/TXT/PDF 导出，数据仅存本机，无需账号 |
 | ArtiGram | [链接](https://artigram.cafeboon.com) | 免费的 AI 作品分享社区：把 ChatGPT 或 Claude 生成的 HTML、React、SVG、Markdown 作品发布为可直接运行的页面，支持分区、投票和评论，也可通过远程 MCP 在对话里直接发布和搜索 |
 | NotebookLM | [链接](https://notebooklm.google.com) | Google 的"基于来源"AI 研究笔记本，回答严格基于上传资料、不编造引用，可一键生成播客式音频概览 |
