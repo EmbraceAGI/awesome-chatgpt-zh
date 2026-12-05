@@ -54,6 +54,7 @@ Claude Code（Anthropic）与 Codex（OpenAI）是 2025–2026 年最主流的�
 | ccmanager | [GitHub](https://github.com/kbwo/ccmanager) | 编码 Agent 会话管理器，支持 Claude Code、Gemini CLI、Codex CLI、Cursor Agent 等 |
 | CodexMonitor | [GitHub](https://github.com/Dimillian/CodexMonitor) | 监控 Codex 任务运行状态的桌面小工具 |
 | cc-connect | [GitHub](https://github.com/chenhg5/cc-connect) | 把 Claude Code / Codex 等接入微信、飞书、钉钉、Telegram 等聊天软件 |
+| dwb-bridge | [官网](https://getdwb.com/) | 闭源（有免费版）。让云端或远程服务器上的 Claude Code、Codex、ChatGPT 等 Agent 通过出站连接在你自己的电脑上执行命令，本机只运行约 10MB 的 dwb-host（支持 macOS / Linux / 树莓派 / OpenWrt），配套网页控制台管理多台设备的会话、审批与改动 |
 
 ## 工作流框架与方法论
 
