@@ -15,19 +15,19 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-06",
-"stars": 1424
+"stars": 1428
 },
 "1panel-dev/maxkb": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 23256
+"stars": 23259
 },
 "1rgs/claude-code-proxy": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-06-23",
-"stars": 3768
+"stars": 3769
 },
 "360ailab-nlp/360layoutanalysis": {
 "archived": false,
@@ -39,67 +39,67 @@
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-12-03",
-"stars": 1907
+"stars": 1911
 },
 "activepieces/activepieces": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 25880
+"pushed": "2026-12-06",
+"stars": 25914
 },
 "affaan-m/ecc": {
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-12-01",
-"stars": 316747
+"stars": 317287
 },
 "ag2ai/ag2": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-05",
-"stars": 5105
+"stars": 5107
 },
 "agentskills/agentskills": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-04",
-"stars": 27884
+"stars": 27906
 },
 "agentsmd/agents.md": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-09-10",
-"stars": 25866
+"stars": 25876
 },
 "agno-agi/agno": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 43398
+"pushed": "2026-12-06",
+"stars": 43404
 },
 "agricidaniel/claude-seo": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-01",
-"stars": 34724
+"stars": 34846
 },
 "ai-boost/awesome-gpts": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-01",
-"stars": 3667
+"stars": 3672
 },
 "ai4finance-foundation/fingpt": {
 "archived": false,
 "lang": "Jupyter Notebook",
 "pushed": "2026-11-18",
-"stars": 21763
+"stars": 21772
 },
 "aider-ai/aider": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-05-22",
-"stars": 50371
+"stars": 50378
 },
 "aigc-audio/audiogpt": {
 "archived": false,
@@ -110,32 +110,32 @@
 "aiskillstore/marketplace": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-04",
+"pushed": "2026-12-06",
 "stars": 510
 },
 "alibaba/open-code-review": {
 "archived": false,
 "lang": "Go",
 "pushed": "2026-12-04",
-"stars": 58297
+"stars": 58402
 },
 "alirezarezvani/claude-skills": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-05",
-"stars": 30924
+"stars": 30958
 },
 "all-hands-ai/openhands": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 94918
+"pushed": "2026-12-06",
+"stars": 94976
 },
 "allenai/olmocr": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-03-25",
-"stars": 19866
+"stars": 19865
 },
 "alpha-vllm/llama2-accessory": {
 "archived": false,
@@ -146,14 +146,14 @@
 "amplifthq/opentag": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-11-30",
+"pushed": "2026-12-06",
 "stars": 1438
 },
 "andrewyng/openworker": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 20573
+"stars": 21012
 },
 "anil-matcha/awesome-gpt-image-2-api-prompts": {
 "archived": false,
@@ -165,85 +165,85 @@
 "archived": false,
 "lang": "Jupyter Notebook",
 "pushed": "2026-11-20",
-"stars": 55677
+"stars": 55744
 },
 "anthropics/claude-agent-sdk-python": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-05",
-"stars": 8714
+"stars": 8720
 },
 "anthropics/claude-agent-sdk-typescript": {
 "archived": false,
 "lang": "Shell",
 "pushed": "2026-12-04",
-"stars": 1923
+"stars": 1926
 },
 "anthropics/claude-code": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 158160
+"pushed": "2026-12-06",
+"stars": 158270
 },
 "anthropics/claude-code-action": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-05",
-"stars": 10206
+"stars": 10215
 },
 "anthropics/claude-plugins-official": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 49176
+"pushed": "2026-12-06",
+"stars": 49254
 },
 "anthropics/claude-quickstarts": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-06",
-"stars": 22078
+"stars": 22110
 },
 "anthropics/knowledge-work-plugins": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-05",
-"stars": 37615
+"stars": 37654
 },
 "anthropics/prompt-eng-interactive-tutorial": {
 "archived": false,
 "lang": "Jupyter Notebook",
 "pushed": "2026-08-28",
-"stars": 40229
+"stars": 40261
 },
 "anthropics/sandbox-runtime": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-02",
-"stars": 7410
+"stars": 7422
 },
 "anthropics/skills": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 204515
+"stars": 204891
 },
 "antonosika/gpt-engineer": {
 "archived": true,
 "lang": "Python",
 "pushed": "2025-05-14",
-"stars": 54925
+"stars": 54922
 },
 "anywhere-labs/dsh-desktop": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-04",
-"stars": 37316
+"pushed": "2026-12-06",
+"stars": 37350
 },
 "apify/crawlee": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 26674
+"pushed": "2026-12-06",
+"stars": 26685
 },
 "appcypher/awesome-mcp-servers": {
 "archived": true,
@@ -255,25 +255,25 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-28",
-"stars": 31072
+"stars": 31080
 },
 "astrbotdevs/astrbot": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 47965
+"pushed": "2026-12-06",
+"stars": 48011
 },
 "automatic1111/stable-diffusion-webui": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-03-02",
-"stars": 165405
+"stars": 165409
 },
 "awdr74100/figwright": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 1656
+"pushed": "2026-12-06",
+"stars": 1660
 },
 "awekrx/autodoc-chatgpt": {
 "archived": false,
@@ -285,7 +285,7 @@
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-12-04",
-"stars": 26219
+"stars": 26273
 },
 "ax1202/pi-feishu-lark": {
 "archived": false,
@@ -315,19 +315,19 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-02",
-"stars": 33127
+"stars": 33200
 },
 "behisecc/awesome-claude-skills": {
 "archived": false,
 "lang": "",
 "pushed": "2026-11-02",
-"stars": 10527
+"stars": 10534
 },
 "benchflow-ai/awesome-evals": {
 "archived": false,
 "lang": "",
 "pushed": "2026-11-04",
-"stars": 1057
+"stars": 1058
 },
 "bentoml/openllm": {
 "archived": false,
@@ -338,8 +338,8 @@
 "berriai/litellm": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 64520
+"pushed": "2026-12-06",
+"stars": 64574
 },
 "bigscience-workshop/model_card": {
 "archived": false,
@@ -351,43 +351,43 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-01-25",
-"stars": 71756
+"stars": 71763
 },
 "black-forest-labs/flux": {
 "archived": false,
 "lang": "Python",
 "pushed": "2025-07-31",
-"stars": 26098
+"stars": 26099
 },
 "black-forest-labs/flux2": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-03-12",
-"stars": 2920
+"stars": 2921
 },
 "bleedline/aimoneyhunter": {
 "archived": false,
 "lang": "",
 "pushed": "2025-10-20",
-"stars": 18429
+"stars": 18431
 },
 "block/goose": {
 "archived": false,
 "lang": "Rust",
 "pushed": "2026-12-04",
-"stars": 57318
+"stars": 57348
 },
 "bloopai/bloop": {
 "archived": true,
 "lang": "Rust",
 "pushed": "2024-12-04",
-"stars": 9473
+"stars": 9472
 },
 "bmad-code-org/bmad-method": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 56209
+"pushed": "2026-12-06",
+"stars": 56249
 },
 "bobleer/deepseek-harness-plugin-mcp": {
 "archived": false,
@@ -399,37 +399,37 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-02",
-"stars": 15019
+"stars": 15018
 },
 "bozhoudev/codex-orange-book": {
 "archived": false,
 "lang": "HTML",
 "pushed": "2026-08-14",
-"stars": 3627
+"stars": 3629
 },
 "brave/brave-search-mcp-server": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-03",
-"stars": 1614
+"stars": 1617
 },
 "browsemake/browser-cli": {
 "archived": false,
 "lang": "JavaScript",
-"pushed": "2026-11-29",
+"pushed": "2026-12-06",
 "stars": 49
 },
 "browser-use/browser-use": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 122783
+"pushed": "2026-12-06",
+"stars": 122854
 },
 "browser-use/web-ui": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-30",
-"stars": 16679
+"stars": 16678
 },
 "browserbase/open-operator": {
 "archived": true,
@@ -441,25 +441,25 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-05",
-"stars": 26257
+"stars": 26267
 },
 "browsermcp/mcp": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-11-12",
-"stars": 7451
+"stars": 7455
 },
 "builderio/gpt-crawler": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2025-07-07",
-"stars": 22410
+"stars": 22409
 },
 "builderio/skills": {
 "archived": false,
 "lang": "JavaScript",
-"pushed": "2026-12-03",
-"stars": 4693
+"pushed": "2026-12-05",
+"stars": 4695
 },
 "butterbase-ai/butterbase": {
 "archived": false,
@@ -470,44 +470,44 @@
 "byaidu/pdfmathtranslate": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 38860
+"pushed": "2026-12-06",
+"stars": 38866
 },
 "bytebot-ai/bytebot": {
 "archived": true,
 "lang": "TypeScript",
 "pushed": "2025-09-12",
-"stars": 11078
+"stars": 11079
 },
 "bytedance-seed/bagel": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-05-04",
-"stars": 6233
+"stars": 6232
 },
 "bytedance/deer-flow": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 86148
+"pushed": "2026-12-06",
+"stars": 86172
 },
 "bytedance/ui-tars": {
 "archived": true,
 "lang": "Python",
 "pushed": "2026-01-27",
-"stars": 11705
+"stars": 11706
 },
 "bytedance/ui-tars-desktop": {
 "archived": true,
 "lang": "TypeScript",
 "pushed": "2026-10-09",
-"stars": 39602
+"stars": 39610
 },
 "calcium-ion/new-api": {
 "archived": false,
 "lang": "Go",
-"pushed": "2026-12-05",
-"stars": 53033
+"pushed": "2026-12-06",
+"stars": 53059
 },
 "camel-ai/camel": {
 "archived": false,
@@ -518,8 +518,8 @@
 "can1357/oh-my-pi": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 40540
+"pushed": "2026-12-06",
+"stars": 40606
 },
 "capitalthought/agentsfirst": {
 "archived": false,
@@ -530,38 +530,38 @@
 "casdoor/casdoor": {
 "archived": false,
 "lang": "Go",
-"pushed": "2026-12-05",
-"stars": 15028
+"pushed": "2026-12-06",
+"stars": 15035
 },
 "ccusage/ccusage": {
 "archived": false,
 "lang": "Rust",
-"pushed": "2026-12-05",
-"stars": 19746
+"pushed": "2026-12-06",
+"stars": 19752
 },
 "charmbracelet/crush": {
 "archived": false,
 "lang": "Go",
 "pushed": "2026-12-05",
-"stars": 29274
+"stars": 29280
 },
 "chatboxai/chatbox": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-03",
-"stars": 42625
+"pushed": "2026-12-06",
+"stars": 42641
 },
 "chatgptnextweb/nextchat": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-10-20",
-"stars": 88982
+"stars": 88984
 },
 "chenhg5/cc-connect": {
 "archived": false,
 "lang": "Go",
-"pushed": "2026-12-05",
-"stars": 16580
+"pushed": "2026-12-06",
+"stars": 16588
 },
 "chenking2020/findthechatgpter": {
 "archived": false,
@@ -573,67 +573,67 @@
 "archived": false,
 "lang": "Go",
 "pushed": "2026-11-11",
-"stars": 7931
+"stars": 7930
 },
 "cherryhq/cherry-studio": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 54144
+"pushed": "2026-12-06",
+"stars": 54170
 },
 "chroma-core/chroma": {
 "archived": false,
 "lang": "Rust",
 "pushed": "2026-12-04",
-"stars": 29828
+"stars": 29835
 },
 "chromedevtools/chrome-devtools-mcp": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-03",
-"stars": 60733
+"stars": 61114
 },
 "cinnamon/kotaemon": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-07-14",
-"stars": 25943
+"stars": 25942
 },
 "claude-code-best/claude-code": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-01",
-"stars": 23578
+"stars": 23580
 },
 "cline/cline": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 72073
+"pushed": "2026-12-06",
+"stars": 72090
 },
 "cloakhq/cloakbrowser": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-04",
-"stars": 35442
+"pushed": "2026-12-05",
+"stars": 35497
 },
 "cloudflare/computer": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-04",
-"stars": 9997
+"stars": 10000
 },
 "cloudflare/mcp-server-cloudflare": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-10-22",
-"stars": 4513
+"stars": 4518
 },
 "cloudflare/security-audit-skill": {
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-09-14",
-"stars": 82409
+"stars": 82613
 },
 "clue-ai/chatyuan": {
 "archived": false,
@@ -644,32 +644,32 @@
 "cobusgreyling/loop-engineering": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 11873
+"pushed": "2026-12-06",
+"stars": 11879
 },
 "coleam00/archon": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 24067
+"pushed": "2026-12-06",
+"stars": 24070
 },
 "comfy-org/comfyui": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 150019
+"pushed": "2026-12-06",
+"stars": 150157
 },
 "comfyanonymous/comfyui": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 150019
+"pushed": "2026-12-06",
+"stars": 150157
 },
 "composiohq/awesome-claude-skills": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-09-18",
-"stars": 81028
+"stars": 81088
 },
 "conghui/replaycode": {
 "archived": false,
@@ -681,31 +681,31 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-03",
-"stars": 36621
+"stars": 36626
 },
 "continuum-ai-corp/orca-ai-incident-archive": {
 "archived": false,
 "lang": "HTML",
 "pushed": "2026-12-03",
-"stars": 817
+"stars": 824
 },
 "continuum-ai-corp/orcareplay": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-10-01",
-"stars": 1274
+"stars": 1278
 },
 "copilotkit/openbot": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 14711
+"pushed": "2026-12-06",
+"stars": 14765
 },
 "copilotkit/opentag": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-01",
-"stars": 1309
+"stars": 1310
 },
 "cosmosshadow/gptpdf": {
 "archived": false,
@@ -717,19 +717,19 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-07-29",
-"stars": 21838
+"stars": 21839
 },
 "crewaiinc/crewai": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 61525
+"stars": 61558
 },
 "crystaldba/postgres-mcp": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-30",
-"stars": 3521
+"stars": 3522
 },
 "cyyself/opentihui": {
 "archived": false,
@@ -740,20 +740,20 @@
 "d4vinci/scrapling": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-04",
-"stars": 108091
+"pushed": "2026-12-05",
+"stars": 108217
 },
 "daijro/camoufox": {
 "archived": false,
 "lang": "C",
 "pushed": "2026-12-04",
-"stars": 14199
+"stars": 14220
 },
 "dair-ai/prompt-engineering-guide": {
 "archived": false,
 "lang": "MDX",
 "pushed": "2026-03-11",
-"stars": 80575
+"stars": 80592
 },
 "dalinvip/awesome-chatgpt": {
 "archived": false,
@@ -764,8 +764,8 @@
 "danny-avila/librechat": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 47853
+"pushed": "2026-12-06",
+"stars": 47876
 },
 "databrickslabs/dolly": {
 "archived": false,
@@ -776,13 +776,13 @@
 "davila7/claude-code-templates": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 34800
+"pushed": "2026-12-06",
+"stars": 34833
 },
 "deepdoctection/deepdoctection": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-11-29",
+"pushed": "2026-12-05",
 "stars": 3279
 },
 "deepseek-ai/3fs": {
@@ -795,7 +795,7 @@
 "archived": false,
 "lang": "",
 "pushed": "2026-09-17",
-"stars": 6508
+"stars": 6510
 },
 "deepseek-ai/awesome-deepseek-coder": {
 "archived": false,
@@ -807,19 +807,19 @@
 "archived": false,
 "lang": "",
 "pushed": "2026-11-13",
-"stars": 40131
+"stars": 40134
 },
 "deepseek-ai/deepep": {
 "archived": false,
 "lang": "Cuda",
 "pushed": "2026-11-27",
-"stars": 10497
+"stars": 10498
 },
 "deepseek-ai/deepgemm": {
 "archived": false,
 "lang": "Cuda",
 "pushed": "2026-11-26",
-"stars": 9261
+"stars": 9264
 },
 "deepseek-ai/deepseek-coder-v2": {
 "archived": false,
@@ -830,8 +830,8 @@
 "deepseek-ai/deepseek-harness": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-11-28",
-"stars": 291082
+"pushed": "2026-12-05",
+"stars": 291383
 },
 "deepseek-ai/deepseek-llm": {
 "archived": false,
@@ -849,31 +849,31 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2025-12-01",
-"stars": 1629
+"stars": 1628
 },
 "deepseek-ai/deepseek-ocr": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-01-27",
-"stars": 24216
+"stars": 24220
 },
 "deepseek-ai/deepseek-ocr-2": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-02-03",
-"stars": 3570
+"stars": 3572
 },
 "deepseek-ai/deepseek-prover-v2": {
 "archived": false,
 "lang": "",
 "pushed": "2025-07-18",
-"stars": 1332
+"stars": 1333
 },
 "deepseek-ai/deepseek-r1": {
 "archived": false,
 "lang": "",
 "pushed": "2025-06-27",
-"stars": 92063
+"stars": 92066
 },
 "deepseek-ai/deepseek-v2": {
 "archived": false,
@@ -885,7 +885,7 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2025-08-28",
-"stars": 104972
+"stars": 104975
 },
 "deepseek-ai/deepseek-v3.2-exp": {
 "archived": false,
@@ -897,7 +897,7 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-07-09",
-"stars": 7354
+"stars": 7355
 },
 "deepseek-ai/dualpipe": {
 "archived": false,
@@ -909,7 +909,7 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-01-14",
-"stars": 4855
+"stars": 4863
 },
 "deepseek-ai/eplb": {
 "archived": false,
@@ -921,7 +921,7 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2025-05-22",
-"stars": 758
+"stars": 759
 },
 "deepseek-ai/flashmla": {
 "archived": false,
@@ -933,7 +933,7 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2025-02-01",
-"stars": 17773
+"stars": 17772
 },
 "deepseek-ai/lplb": {
 "archived": false,
@@ -957,19 +957,19 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2025-03-05",
-"stars": 5043
+"stars": 5042
 },
 "deepseek-ai/tilekernels": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-27",
-"stars": 2111
+"stars": 2112
 },
 "deepset-ai/haystack": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-05",
-"stars": 27166
+"stars": 27172
 },
 "deeptecher/awesome-chatgpt-resource-zh": {
 "archived": false,
@@ -987,19 +987,19 @@
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-12-01",
-"stars": 7554
+"stars": 7553
 },
 "dimillian/codexmonitor": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-03-26",
-"stars": 4386
+"stars": 4387
 },
 "ding113/claude-code-hub": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-11-18",
-"stars": 3396
+"stars": 3395
 },
 "disler/pi-vs-claude-code": {
 "archived": false,
@@ -1017,7 +1017,7 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 71464
+"stars": 71507
 },
 "domeccleston/sharegpt": {
 "archived": true,
@@ -1028,20 +1028,20 @@
 "dominic789654/awesome-deepseek-harness": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
+"pushed": "2026-12-06",
 "stars": 453
 },
 "donchitos/claude-code-game-studios": {
 "archived": false,
 "lang": "Shell",
 "pushed": "2026-11-09",
-"stars": 42101
+"stars": 42242
 },
 "droidrun/mobilerun": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 10195
+"stars": 10201
 },
 "dsdanielpark/amazing-bard-prompts": {
 "archived": false,
@@ -1059,7 +1059,7 @@
 "archived": false,
 "lang": "Zig",
 "pushed": "2026-11-25",
-"stars": 2953
+"stars": 2956
 },
 "e10nma2k/cc-mini": {
 "archived": false,
@@ -1071,19 +1071,19 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-10-23",
-"stars": 2424
+"stars": 2425
 },
 "earendil-works/pi": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 125670
+"pushed": "2026-12-06",
+"stars": 125818
 },
 "elder-plinius/cl4r1t4s": {
 "archived": false,
 "lang": "",
 "pushed": "2026-11-09",
-"stars": 53967
+"stars": 53986
 },
 "eleutherai/gpt-neox": {
 "archived": false,
@@ -1101,7 +1101,7 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 70078
+"stars": 70110
 },
 "emcf/engshell": {
 "archived": false,
@@ -1119,25 +1119,25 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-02",
-"stars": 20372
+"stars": 20374
 },
 "esengine/deepseek-reasonix": {
 "archived": true,
 "lang": "Go",
 "pushed": "2026-11-12",
-"stars": 36027
+"stars": 36016
 },
 "eugeneyan/open-llms": {
 "archived": false,
 "lang": "",
 "pushed": "2025-02-13",
-"stars": 12887
+"stars": 12888
 },
 "executeautomation/mcp-playwright": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2025-12-13",
-"stars": 5684
+"stars": 5686
 },
 "f-o-x11/deed-page-skill": {
 "archived": false,
@@ -1148,38 +1148,38 @@
 "f/awesome-chatgpt-prompts": {
 "archived": false,
 "lang": "MDX",
-"pushed": "2026-12-05",
-"stars": 179293
+"pushed": "2026-12-06",
+"stars": 179339
 },
 "facebookresearch/codellama": {
 "archived": true,
 "lang": "Python",
 "pushed": "2024-08-12",
-"stars": 16192
+"stars": 16191
 },
 "facebookresearch/faiss": {
 "archived": false,
 "lang": "C++",
 "pushed": "2026-12-04",
-"stars": 42045
+"stars": 42050
 },
 "facebookresearch/llama": {
 "archived": false,
 "lang": "Python",
 "pushed": "2025-01-26",
-"stars": 59653
+"stars": 59654
 },
 "facebookresearch/segment-anything": {
 "archived": false,
 "lang": "Jupyter Notebook",
 "pushed": "2024-09-18",
-"stars": 55221
+"stars": 55225
 },
 "farion1231/cc-switch": {
 "archived": false,
 "lang": "Rust",
 "pushed": "2026-12-05",
-"stars": 159253
+"stars": 159402
 },
 "fengyuli-dev/multimedia-gpt": {
 "archived": false,
@@ -1191,19 +1191,19 @@
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-10-12",
-"stars": 195
+"stars": 196
 },
 "firecrawl/anydoc": {
 "archived": false,
 "lang": "Rust",
 "pushed": "2026-11-18",
-"stars": 23843
+"stars": 23858
 },
 "firecrawl/firecrawl": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-05",
-"stars": 216958
+"stars": 217353
 },
 "fkiene/llmtrim": {
 "archived": false,
@@ -1221,25 +1221,25 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-10-27",
-"stars": 12387
+"stars": 12386
 },
 "flowiseai/flowise": {
 "archived": true,
 "lang": "TypeScript",
 "pushed": "2026-08-13",
-"stars": 55601
+"stars": 55603
 },
 "foundationagents/metagpt": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-01-21",
-"stars": 71573
+"stars": 71578
 },
 "foundationagents/openmanus": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-02",
-"stars": 59081
+"stars": 59087
 },
 "foundationvision/infinity": {
 "archived": false,
@@ -1251,19 +1251,19 @@
 "archived": false,
 "lang": "",
 "pushed": "2024-07-21",
-"stars": 6610
+"stars": 6611
 },
 "fuergaosi233/claude-code-proxy": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-03-12",
-"stars": 2798
+"stars": 2799
 },
 "geekan/metagpt": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-01-21",
-"stars": 71573
+"stars": 71578
 },
 "gencay/vscode-chatgpt": {
 "archived": false,
@@ -1274,50 +1274,50 @@
 "genspark-ai/genoffice": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-04",
-"stars": 13358
+"pushed": "2026-12-06",
+"stars": 13396
 },
 "getmaxun/maxun": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-01",
-"stars": 18625
+"stars": 18631
 },
 "getsentry/sentry-mcp": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
+"pushed": "2026-12-06",
 "stars": 988
 },
 "ggerganov/llama.cpp": {
 "archived": false,
 "lang": "C++",
-"pushed": "2026-12-05",
-"stars": 137357
+"pushed": "2026-12-06",
+"stars": 137769
 },
 "ggml-org/llama.cpp": {
 "archived": false,
 "lang": "C++",
-"pushed": "2026-12-05",
-"stars": 137357
+"pushed": "2026-12-06",
+"stars": 137769
 },
 "giskard-ai/giskard-oss": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-02",
-"stars": 5990
+"pushed": "2026-12-06",
+"stars": 5991
 },
 "github/github-mcp-server": {
 "archived": false,
 "lang": "Go",
 "pushed": "2026-12-04",
-"stars": 34988
+"stars": 35009
 },
 "github/spec-kit": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 153865
+"stars": 154040
 },
 "gkamradt/langchain-tutorials": {
 "archived": false,
@@ -1335,25 +1335,25 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-25",
-"stars": 5904
+"stars": 5908
 },
 "google-gemini/gemini-cli": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 109638
+"pushed": "2026-12-06",
+"stars": 109681
 },
 "google-research/android_world": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-10",
-"stars": 1037
+"stars": 1038
 },
 "google/gemma.cpp": {
 "archived": false,
 "lang": "C++",
-"pushed": "2026-12-04",
-"stars": 7096
+"pushed": "2026-12-06",
+"stars": 7098
 },
 "google/gemma_pytorch": {
 "archived": true,
@@ -1370,14 +1370,14 @@
 "graphify-labs/graphify": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-03",
-"stars": 157223
+"pushed": "2026-12-05",
+"stars": 157528
 },
 "greydgl/pentestgpt": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-07-14",
-"stars": 16744
+"stars": 16754
 },
 "guangzhengli/chatfiles": {
 "archived": false,
@@ -1395,13 +1395,13 @@
 "archived": false,
 "lang": "Rust",
 "pushed": "2026-11-01",
-"stars": 3581
+"stars": 3582
 },
 "hannibal046/awesome-llm": {
 "archived": false,
 "lang": "",
 "pushed": "2025-07-31",
-"stars": 27536
+"stars": 27541
 },
 "harnesslab/claw-code-agent": {
 "archived": false,
@@ -1413,19 +1413,19 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-03",
-"stars": 147600
+"stars": 147760
 },
 "headroomlabs-ai/headroom": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 81521
+"pushed": "2026-12-06",
+"stars": 81586
 },
 "hesreallyhim/awesome-claude-code": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 59409
+"pushed": "2026-12-06",
+"stars": 59469
 },
 "heymrun/heym": {
 "archived": false,
@@ -1437,7 +1437,7 @@
 "archived": false,
 "lang": "Go",
 "pushed": "2026-12-03",
-"stars": 9920
+"stars": 9926
 },
 "hirokawaguchi/open-genai": {
 "archived": false,
@@ -1455,7 +1455,7 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-01",
-"stars": 76407
+"stars": 76415
 },
 "hkuds/agentspace": {
 "archived": false,
@@ -1485,31 +1485,31 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 21950
+"stars": 21952
 },
 "huggingface/smolagents": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-04",
-"stars": 30670
+"pushed": "2026-12-06",
+"stars": 30679
 },
 "huggingface/transformers": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 169637
+"pushed": "2026-12-06",
+"stars": 169673
 },
 "hwchase17/langchain": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 150405
+"pushed": "2026-12-06",
+"stars": 150441
 },
 "imartinez/privategpt": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-03",
-"stars": 57663
+"stars": 57662
 },
 "imaurer/awesome-decentralized-llm": {
 "archived": false,
@@ -1521,19 +1521,19 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2025-11-10",
-"stars": 38716
+"stars": 38718
 },
 "infiniflow/ragflow": {
 "archived": false,
 "lang": "Go",
-"pushed": "2026-12-05",
-"stars": 95183
+"pushed": "2026-12-06",
+"stars": 95214
 },
 "inkeep/open-knowledge": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 4957
+"pushed": "2026-12-06",
+"stars": 4959
 },
 "intel/intel-extension-for-transformers": {
 "archived": true,
@@ -1545,7 +1545,7 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2025-11-24",
-"stars": 2501
+"stars": 2500
 },
 "intitni/copilotforxcode": {
 "archived": false,
@@ -1557,19 +1557,19 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-05",
-"stars": 29240
+"stars": 29244
 },
 "iofficeai/officecli": {
 "archived": false,
 "lang": "C#",
 "pushed": "2026-12-01",
-"stars": 33776
+"stars": 33790
 },
 "ivanmurzak/godot-mcp": {
 "archived": false,
 "lang": "C#",
-"pushed": "2026-12-04",
-"stars": 400
+"pushed": "2026-12-05",
+"stars": 402
 },
 "jackmort/chatgpt.nvim": {
 "archived": false,
@@ -1581,31 +1581,31 @@
 "archived": false,
 "lang": "Markdown",
 "pushed": "2026-11-19",
-"stars": 13572
+"stars": 13658
 },
 "jamez-bondos/awesome-gpt4o-images": {
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2025-05-26",
-"stars": 8184
+"stars": 8185
 },
 "jeinlee1991/chinese-llm-benchmark": {
 "archived": false,
 "lang": "",
 "pushed": "2026-11-27",
-"stars": 6537
+"stars": 6539
 },
 "jerryjliu/llama_index": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 53140
+"stars": 53155
 },
 "jev-chat/jev-chat-jarvis": {
 "archived": false,
 "lang": "Kotlin",
 "pushed": "2026-11-05",
-"stars": 8593
+"stars": 8616
 },
 "jiayi-pan/tinyzero": {
 "archived": false,
@@ -1616,8 +1616,8 @@
 "jimliu/baoyu-design": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 1010
+"pushed": "2026-12-06",
+"stars": 1030
 },
 "jimmylv/awesome-nano-banana": {
 "archived": false,
@@ -1629,13 +1629,13 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-01",
-"stars": 12309
+"stars": 12312
 },
 "jmorganca/ollama": {
 "archived": false,
 "lang": "Go",
 "pushed": "2026-12-05",
-"stars": 189176
+"stars": 189304
 },
 "jncraton/languagemodels": {
 "archived": false,
@@ -1647,7 +1647,7 @@
 "archived": false,
 "lang": "Shell",
 "pushed": "2026-12-02",
-"stars": 22541
+"stars": 22557
 },
 "js-lee-ai/awesome-llm-agent-papers": {
 "archived": false,
@@ -1671,79 +1671,79 @@
 "archived": false,
 "lang": "Go",
 "pushed": "2026-12-05",
-"stars": 124976
+"stars": 125126
 },
 "jupyterlab/jupyter-ai": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 4458
+"stars": 4459
 },
 "jushbjj/mr.-ranedeer-ai-tutor": {
 "archived": false,
 "lang": "",
 "pushed": "2025-09-30",
-"stars": 29522
+"stars": 29524
 },
 "jxnl/instructor": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-03",
-"stars": 14167
+"stars": 14170
 },
 "karanb192/awesome-claude-skills": {
 "archived": false,
 "lang": "",
 "pushed": "2026-11-25",
-"stars": 618
+"stars": 620
 },
 "karovia/fullstack-ai-agent-roadmap": {
 "archived": false,
 "lang": "",
 "pushed": "2026-09-07",
-"stars": 627
+"stars": 630
 },
 "karpathy/llama2.c": {
 "archived": false,
 "lang": "C",
 "pushed": "2024-08-06",
-"stars": 20512
+"stars": 20518
 },
 "karpathy/llm.c": {
 "archived": false,
 "lang": "Cuda",
 "pushed": "2025-06-26",
-"stars": 31619
+"stars": 31625
 },
 "karpathy/micrograd": {
 "archived": false,
 "lang": "Jupyter Notebook",
 "pushed": "2026-08-03",
-"stars": 19265
+"stars": 19277
 },
 "karpathy/mingpt": {
 "archived": false,
 "lang": "Python",
 "pushed": "2024-08-15",
-"stars": 25077
+"stars": 25082
 },
 "karpathy/nanochat": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-09-07",
-"stars": 61102
+"stars": 61127
 },
 "karpathy/nanogpt": {
 "archived": false,
 "lang": "Python",
 "pushed": "2025-11-12",
-"stars": 65351
+"stars": 65380
 },
 "karpathy/nn-zero-to-hero": {
 "archived": false,
 "lang": "Jupyter Notebook",
 "pushed": "2024-08-18",
-"stars": 26175
+"stars": 26194
 },
 "kbwo/ccmanager": {
 "archived": false,
@@ -1766,26 +1766,26 @@
 "kilo-org/kilocode": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 28206
+"pushed": "2026-12-06",
+"stars": 28215
 },
 "kirodotdev/kirocrew": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 5235
+"pushed": "2026-12-06",
+"stars": 5246
 },
 "kohya-ss/sd-scripts": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-26",
-"stars": 7286
+"stars": 7288
 },
 "komoridev/nonebot-plugin-deepseek": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-07-24",
-"stars": 177
+"stars": 178
 },
 "korotovsky/slack-mcp-server": {
 "archived": false,
@@ -1796,8 +1796,8 @@
 "kortix-ai/suna": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 20862
+"pushed": "2026-12-06",
+"stars": 20864
 },
 "krisyangdev/motionboard": {
 "archived": false,
@@ -1809,55 +1809,55 @@
 "archived": false,
 "lang": "Rust",
 "pushed": "2026-11-22",
-"stars": 10360
+"stars": 10359
 },
 "kunagent/kun": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-01",
-"stars": 6385
+"pushed": "2026-12-06",
+"stars": 6389
 },
 "kvcache-ai/agentenv": {
 "archived": false,
 "lang": "Rust",
-"pushed": "2026-12-04",
-"stars": 3812
+"pushed": "2026-12-05",
+"stars": 3814
 },
 "kvcache-ai/ktransformers": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-26",
-"stars": 19734
+"stars": 19735
 },
 "kyrolabs/awesome-langchain": {
 "archived": false,
 "lang": "",
 "pushed": "2026-12-03",
-"stars": 9611
+"stars": 9610
 },
 "labring/fastgpt": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 30146
+"pushed": "2026-12-06",
+"stars": 30149
 },
 "laion-ai/open-assistant": {
 "archived": false,
 "lang": "Python",
 "pushed": "2024-08-17",
-"stars": 37340
+"stars": 37341
 },
 "lancedb/lancedb": {
 "archived": false,
 "lang": "Rust",
-"pushed": "2026-12-05",
-"stars": 12043
+"pushed": "2026-12-06",
+"stars": 12048
 },
 "langchain-ai/langchain": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 150405
+"pushed": "2026-12-06",
+"stars": 150441
 },
 "langchain-ai/langchain-aiplugin": {
 "archived": true,
@@ -1868,38 +1868,38 @@
 "langchain-ai/langgraph": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-04",
-"stars": 45855
+"pushed": "2026-12-06",
+"stars": 45900
 },
 "langchain-ai/openwiki": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 18262
+"pushed": "2026-12-06",
+"stars": 18270
 },
 "langflow-ai/langflow": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 157107
+"pushed": "2026-12-06",
+"stars": 157117
 },
 "langfuse/langfuse": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 38230
+"pushed": "2026-12-06",
+"stars": 38261
 },
 "langgenius/dify": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 162444
+"pushed": "2026-12-06",
+"stars": 162498
 },
 "langgptai/awesome-claude-prompts": {
 "archived": false,
 "lang": "",
 "pushed": "2026-11-14",
-"stars": 5618
+"stars": 5621
 },
 "lavague-ai/lavague": {
 "archived": false,
@@ -1917,31 +1917,31 @@
 "archived": false,
 "lang": "Go",
 "pushed": "2025-07-08",
-"stars": 5613
+"stars": 5612
 },
 "lemma-work/lemma-platform": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-03",
-"stars": 665
+"pushed": "2026-12-05",
+"stars": 668
 },
 "leonxlnx/taste-skill": {
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-12-04",
-"stars": 125732
+"stars": 126121
 },
 "lessweb/deepcode-cli": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-01",
-"stars": 2186
+"stars": 2188
 },
 "li-plus/chatglm.cpp": {
 "archived": false,
 "lang": "C++",
 "pushed": "2024-07-31",
-"stars": 2958
+"stars": 2957
 },
 "lianjiatech/belle": {
 "archived": false,
@@ -1965,7 +1965,7 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-05",
-"stars": 18886
+"stars": 18893
 },
 "lightning-ai/lit-llama": {
 "archived": false,
@@ -1983,31 +1983,31 @@
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-11-25",
-"stars": 22672
+"stars": 22691
 },
 "lllyasviel/controlnet": {
 "archived": false,
 "lang": "Python",
 "pushed": "2024-02-25",
-"stars": 34167
+"stars": 34169
 },
 "lllyasviel/fooocus": {
 "archived": false,
 "lang": "Python",
 "pushed": "2025-12-01",
-"stars": 54033
+"stars": 54059
 },
 "lllyasviel/stable-diffusion-webui-forge": {
 "archived": false,
 "lang": "Python",
 "pushed": "2025-07-31",
-"stars": 13175
+"stars": 13185
 },
 "lm-sys/fastchat": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-05-01",
-"stars": 39549
+"stars": 39550
 },
 "lmnr-ai/index": {
 "archived": true,
@@ -2018,20 +2018,20 @@
 "lobehub/lobe-chat": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 86446
+"pushed": "2026-12-06",
+"stars": 86462
 },
 "logspace-ai/langflow": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 157107
+"pushed": "2026-12-06",
+"stars": 157117
 },
 "lss233/chatgpt-mirai-qq-bot": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-10-22",
-"stars": 19334
+"stars": 19333
 },
 "lucassssss/eechat": {
 "archived": false,
@@ -2049,7 +2049,7 @@
 "archived": false,
 "lang": "C#",
 "pushed": "2026-11-24",
-"stars": 9113
+"stars": 9117
 },
 "manutej/luxor-claude-marketplace": {
 "archived": false,
@@ -2060,14 +2060,14 @@
 "markus-global/markus": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
+"pushed": "2026-12-06",
 "stars": 223
 },
 "mattpocock/skills": {
 "archived": false,
 "lang": "Shell",
 "pushed": "2026-12-05",
-"stars": 339882
+"stars": 340774
 },
 "mckaywrigley/ai-code-translator": {
 "archived": false,
@@ -2079,37 +2079,37 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2024-08-03",
-"stars": 33302
+"stars": 33300
 },
 "mcmonkeyprojects/swarmui": {
 "archived": false,
 "lang": "C#",
-"pushed": "2026-12-01",
-"stars": 4852
+"pushed": "2026-12-05",
+"stars": 4856
 },
 "mem0ai/mem0": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 70078
+"stars": 70110
 },
 "mempalace/mempalace": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-04",
-"stars": 60819
+"pushed": "2026-12-06",
+"stars": 60839
 },
 "mendableai/firecrawl-mcp-server": {
 "archived": false,
 "lang": "JavaScript",
-"pushed": "2026-12-04",
-"stars": 7994
+"pushed": "2026-12-06",
+"stars": 7999
 },
 "meta-llama/llama-agentic-system": {
 "archived": true,
 "lang": "",
 "pushed": "2025-08-05",
-"stars": 4284
+"stars": 4283
 },
 "meta-llama/llama-models": {
 "archived": false,
@@ -2126,8 +2126,8 @@
 "meta-llama/llama-toolchain": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-04",
-"stars": 8474
+"pushed": "2026-12-06",
+"stars": 8475
 },
 "meta-llama/purplellama": {
 "archived": false,
@@ -2139,19 +2139,19 @@
 "archived": false,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12-05",
-"stars": 81803
+"stars": 81992
 },
 "microsoft/ai-for-beginners": {
 "archived": false,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12-03",
-"stars": 71566
+"stars": 71604
 },
 "microsoft/autogen": {
 "archived": true,
 "lang": "Python",
 "pushed": "2026-11-12",
-"stars": 61966
+"stars": 61967
 },
 "microsoft/azurechatgpt": {
 "archived": true,
@@ -2168,20 +2168,20 @@
 "microsoft/flint-chart": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
+"pushed": "2026-12-06",
 "stars": 4638
 },
 "microsoft/generative-ai-for-beginners": {
 "archived": false,
 "lang": "Jupyter Notebook",
-"pushed": "2026-12-04",
-"stars": 124884
+"pushed": "2026-12-06",
+"stars": 124946
 },
 "microsoft/graphrag": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-01",
-"stars": 36846
+"stars": 36854
 },
 "microsoft/guidance": {
 "archived": false,
@@ -2193,13 +2193,13 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2025-07-29",
-"stars": 25848
+"stars": 25859
 },
 "microsoft/markitdown": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-03",
-"stars": 199844
+"stars": 199983
 },
 "microsoft/nlweb": {
 "archived": false,
@@ -2211,49 +2211,49 @@
 "archived": false,
 "lang": "Jupyter Notebook",
 "pushed": "2026-11-25",
-"stars": 25667
+"stars": 25671
 },
 "microsoft/phi-3cookbook": {
 "archived": false,
 "lang": "Jupyter Notebook",
-"pushed": "2026-12-05",
+"pushed": "2026-12-06",
 "stars": 3913
 },
 "microsoft/playwright": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-05",
-"stars": 101830
+"stars": 101921
 },
 "microsoft/playwright-mcp": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-01",
-"stars": 40539
+"stars": 40584
 },
 "microsoft/promptflow": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-22",
-"stars": 11280
+"stars": 11282
 },
 "microsoft/semantic-kernel": {
 "archived": false,
 "lang": "C#",
 "pushed": "2026-12-04",
-"stars": 28835
+"stars": 28841
 },
 "microsoft/skill-recorder": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-11-25",
-"stars": 5974
+"stars": 5980
 },
 "microsoft/skillopt": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-02",
-"stars": 19583
+"stars": 19614
 },
 "microsoft/typechat": {
 "archived": false,
@@ -2264,8 +2264,8 @@
 "milvus-io/milvus": {
 "archived": false,
 "lang": "Go",
-"pushed": "2026-12-05",
-"stars": 46811
+"pushed": "2026-12-06",
+"stars": 46817
 },
 "minorjerry/webvoyager": {
 "archived": false,
@@ -2276,26 +2276,26 @@
 "mintplex-labs/anything-llm": {
 "archived": false,
 "lang": "JavaScript",
-"pushed": "2026-11-24",
-"stars": 68923
+"pushed": "2026-12-06",
+"stars": 68949
 },
 "mishushakov/llm-scraper": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-10-26",
-"stars": 6970
+"stars": 6971
 },
 "mistralai/mistral-src": {
 "archived": true,
 "lang": "Jupyter Notebook",
 "pushed": "2026-06-16",
-"stars": 10822
+"stars": 10823
 },
 "mlc-ai/mlc-llm": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-21",
-"stars": 23507
+"stars": 23518
 },
 "mlfoundations/open_flamingo": {
 "archived": false,
@@ -2307,13 +2307,13 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-05",
-"stars": 92547
+"stars": 92579
 },
 "modelcontextprotocol/typescript-sdk": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-11-30",
-"stars": 13869
+"stars": 13875
 },
 "modelscope/awesome-vibe-research": {
 "archived": false,
@@ -2325,19 +2325,19 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-01",
-"stars": 13467
+"stars": 13469
 },
 "modelstudioai/cli": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-04",
-"stars": 379
+"stars": 380
 },
 "mooler0410/llmspracticalguide": {
 "archived": false,
 "lang": "",
 "pushed": "2026-04-08",
-"stars": 10217
+"stars": 10218
 },
 "moonshotai/kimi-k2": {
 "archived": false,
@@ -2349,13 +2349,13 @@
 "archived": false,
 "lang": "",
 "pushed": "2026-08-06",
-"stars": 9159
+"stars": 9161
 },
 "mshumer/gpt-prompt-engineer": {
 "archived": false,
 "lang": "Jupyter Notebook",
 "pushed": "2025-10-16",
-"stars": 9674
+"stars": 9673
 },
 "mukulpatnaik/researchgpt": {
 "archived": true,
@@ -2367,13 +2367,13 @@
 "archived": false,
 "lang": "",
 "pushed": "2026-04-20",
-"stars": 238629
+"stars": 238849
 },
 "musistudio/claude-code-router": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-11-21",
-"stars": 38482
+"stars": 38484
 },
 "n3d1117/chatgpt-telegram-bot": {
 "archived": false,
@@ -2385,13 +2385,13 @@
 "archived": true,
 "lang": "TypeScript",
 "pushed": "2026-06-29",
-"stars": 1786
+"stars": 1785
 },
 "n8n-io/n8n": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 213145
+"pushed": "2026-12-06",
+"stars": 213237
 },
 "nagi-ovo/dsh-find-plugins": {
 "archived": false,
@@ -2403,19 +2403,19 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-04",
-"stars": 5379
+"stars": 5382
 },
 "nanobrowser/nanobrowser": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-04",
-"stars": 14476
+"stars": 14486
 },
 "nashsu/llm_wiki": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-10-21",
-"stars": 22093
+"stars": 22108
 },
 "netease-youdao/bcembedding": {
 "archived": false,
@@ -2432,8 +2432,8 @@
 "neuml/txtai": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-03",
-"stars": 13773
+"pushed": "2026-12-05",
+"stars": 13783
 },
 "nicepkg/gpt-runner": {
 "archived": false,
@@ -2445,7 +2445,7 @@
 "archived": false,
 "lang": "",
 "pushed": "2023-05-03",
-"stars": 4820
+"stars": 4819
 },
 "nilsherzig/llocalsearch": {
 "archived": true,
@@ -2463,7 +2463,7 @@
 "archived": false,
 "lang": "C++",
 "pushed": "2025-05-27",
-"stars": 77331
+"stars": 77333
 },
 "notasithlord/peerd": {
 "archived": false,
@@ -2474,38 +2474,38 @@
 "nottelabs/notte": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 2098
+"pushed": "2026-12-06",
+"stars": 2099
 },
 "nousresearch/hermes-agent": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 268424
+"pushed": "2026-12-06",
+"stars": 268633
 },
 "nutlope/hallmark": {
 "archived": false,
 "lang": "CSS",
 "pushed": "2026-11-11",
-"stars": 67023
+"stars": 67483
 },
 "nvidia/skillspector": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 28812
+"stars": 28909
 },
 "obra/superpowers": {
 "archived": false,
 "lang": "Shell",
 "pushed": "2026-11-28",
-"stars": 333009
+"stars": 333478
 },
 "obra/superpowers-marketplace": {
 "archived": false,
 "lang": "",
 "pushed": "2026-11-22",
-"stars": 1347
+"stars": 1348
 },
 "obra/superpowers-skills": {
 "archived": true,
@@ -2523,43 +2523,43 @@
 "archived": false,
 "lang": "Go",
 "pushed": "2026-12-05",
-"stars": 189176
+"stars": 189305
 },
 "omnigent-ai/omnigent": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 11685
+"pushed": "2026-12-06",
+"stars": 11692
 },
 "oobabooga/text-generation-webui": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-08-17",
-"stars": 47752
+"stars": 47756
 },
 "oomol-lab/open-connector": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 6344
+"pushed": "2026-12-06",
+"stars": 6345
 },
 "open-webui/open-webui": {
 "archived": false,
 "lang": "Svelte",
-"pushed": "2026-12-05",
-"stars": 160268
+"pushed": "2026-12-06",
+"stars": 160340
 },
 "openadaptai/openadapt": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-05",
-"stars": 1913
+"stars": 1914
 },
 "openai/codex": {
 "archived": false,
 "lang": "Rust",
-"pushed": "2026-12-05",
-"stars": 137368
+"pushed": "2026-12-06",
+"stars": 137439
 },
 "openai/codex-action": {
 "archived": false,
@@ -2571,43 +2571,43 @@
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-07-08",
-"stars": 35714
+"stars": 35736
 },
 "openai/codex-security": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 14575
+"pushed": "2026-12-06",
+"stars": 14590
 },
 "openai/openai-agents-python": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 31054
+"pushed": "2026-12-06",
+"stars": 31061
 },
 "openai/openai-cookbook": {
 "archived": false,
 "lang": "Jupyter Notebook",
-"pushed": "2026-12-03",
-"stars": 77653
+"pushed": "2026-12-06",
+"stars": 77685
 },
 "openai/openai-node": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 11299
+"pushed": "2026-12-06",
+"stars": 11302
 },
 "openai/openai-python": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 32312
+"pushed": "2026-12-06",
+"stars": 32317
 },
 "openai/skills": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-10-28",
-"stars": 29323
+"stars": 29341
 },
 "openai/swelancer-benchmark": {
 "archived": true,
@@ -2636,14 +2636,14 @@
 "openclaw/openclaw": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 395661
+"pushed": "2026-12-06",
+"stars": 395718
 },
 "opendatalab/mineru": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 84751
+"pushed": "2026-12-06",
+"stars": 84778
 },
 "opengvlab/genexam": {
 "archived": false,
@@ -2654,7 +2654,7 @@
 "openinterpreter/open-interpreter": {
 "archived": false,
 "lang": "Rust",
-"pushed": "2026-12-04",
+"pushed": "2026-12-06",
 "stars": 69026
 },
 "openlm-research/open_llama": {
@@ -2673,31 +2673,31 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-27",
-"stars": 2064
+"stars": 2066
 },
 "openspg/kag": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-19",
-"stars": 9213
+"stars": 9214
 },
 "optimalscale/lmflow": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-08-10",
-"stars": 8481
+"stars": 8479
 },
 "orbi-build/orbi": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-04",
-"stars": 263
+"pushed": "2026-12-06",
+"stars": 264
 },
 "ostris/ai-toolkit": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-01",
-"stars": 12773
+"stars": 12783
 },
 "osu-nlp-group/mind2web": {
 "archived": false,
@@ -2721,7 +2721,7 @@
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-12-03",
-"stars": 2728
+"stars": 2731
 },
 "pasky/pi-omplike-advisor": {
 "archived": false,
@@ -2732,32 +2732,32 @@
 "pbakaus/impeccable": {
 "archived": false,
 "lang": "Rust",
-"pushed": "2026-12-05",
-"stars": 122204
+"pushed": "2026-12-06",
+"stars": 122684
 },
 "pengxiao-song/lawgpt": {
 "archived": false,
 "lang": "Python",
 "pushed": "2024-06-11",
-"stars": 6052
+"stars": 6053
 },
 "petergyang/no-ai-slop": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-09-02",
-"stars": 14020
+"stars": 14034
 },
 "pgvector/pgvector": {
 "archived": false,
 "lang": "C",
-"pushed": "2026-12-05",
-"stars": 23934
+"pushed": "2026-12-06",
+"stars": 23940
 },
 "phodal/aigc": {
 "archived": false,
 "lang": "Rust",
 "pushed": "2024-01-23",
-"stars": 1649
+"stars": 1650
 },
 "phoebussi/alpaca-cot": {
 "archived": false,
@@ -2769,19 +2769,19 @@
 "archived": false,
 "lang": "",
 "pushed": "2026-09-03",
-"stars": 24172
+"stars": 24175
 },
 "pku-yuangroup/chatlaw": {
 "archived": false,
 "lang": "",
 "pushed": "2025-01-04",
-"stars": 7641
+"stars": 7643
 },
 "plandex-ai/plandex": {
 "archived": false,
 "lang": "Go",
 "pushed": "2025-10-03",
-"stars": 15937
+"stars": 15936
 },
 "plexpt/awesome-chatgpt-prompts-zh": {
 "archived": false,
@@ -2793,7 +2793,7 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-11-20",
-"stars": 13480
+"stars": 13483
 },
 "prompt-engineering/prompt-patterns": {
 "archived": false,
@@ -2805,37 +2805,37 @@
 "archived": false,
 "lang": "Jupyter Notebook",
 "pushed": "2023-03-11",
-"stars": 5714
+"stars": 5715
 },
 "promptfoo/promptfoo": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 28016
+"pushed": "2026-12-06",
+"stars": 28048
 },
 "punkpeye/awesome-mcp-servers": {
 "archived": false,
 "lang": "",
 "pushed": "2026-12-03",
-"stars": 98828
+"stars": 98873
 },
 "puppeteer/puppeteer": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-04",
-"stars": 95941
+"pushed": "2026-12-06",
+"stars": 95947
 },
 "pydantic/pydantic-ai": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 21545
+"pushed": "2026-12-06",
+"stars": 21552
 },
 "pythagora-io/gpt-pilot": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-06-18",
-"stars": 33631
+"stars": 33630
 },
 "qataruts/monlite": {
 "archived": false,
@@ -2847,13 +2847,13 @@
 "archived": false,
 "lang": "Rust",
 "pushed": "2026-12-05",
-"stars": 35890
+"stars": 35902
 },
 "quantumnous/new-api": {
 "archived": false,
 "lang": "Go",
-"pushed": "2026-12-05",
-"stars": 53033
+"pushed": "2026-12-06",
+"stars": 53059
 },
 "qunash/chatgpt-advanced": {
 "archived": false,
@@ -2870,14 +2870,14 @@
 "qwenlm/qwen-code": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 31124
+"pushed": "2026-12-06",
+"stars": 31142
 },
 "qwenlm/qwen-image": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-02-10",
-"stars": 8516
+"stars": 8520
 },
 "qwenlm/qwen2.5": {
 "archived": false,
@@ -2907,7 +2907,7 @@
 "archived": false,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12-05",
-"stars": 109573
+"stars": 109611
 },
 "ray-project/llm-numbers": {
 "archived": false,
@@ -2919,7 +2919,7 @@
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-10-01",
-"stars": 2105
+"stars": 2106
 },
 "revfactory/webtoon-harness": {
 "archived": false,
@@ -2931,13 +2931,13 @@
 "archived": true,
 "lang": "TypeScript",
 "pushed": "2025-04-29",
-"stars": 36268
+"stars": 36266
 },
 "rlaope/oh-my-hermes": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 6383
+"pushed": "2026-12-06",
+"stars": 6402
 },
 "rockchinq/langbot": {
 "archived": false,
@@ -2955,25 +2955,25 @@
 "archived": true,
 "lang": "TypeScript",
 "pushed": "2026-05-15",
-"stars": 24225
+"stars": 24224
 },
 "router-for-me/cliproxyapi": {
 "archived": false,
 "lang": "Go",
-"pushed": "2026-12-05",
-"stars": 60045
+"pushed": "2026-12-06",
+"stars": 60140
 },
 "run-llama/llama_index": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 53140
+"stars": 53155
 },
 "ruvnet/ruflo": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 82879
+"pushed": "2026-12-06",
+"stars": 82915
 },
 "scir-hi/huatuo-llama-med-chinese": {
 "archived": false,
@@ -2985,19 +2985,19 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-10-06",
-"stars": 33071
+"stars": 33084
 },
 "sgl-project/sglang": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 39425
+"pushed": "2026-12-06",
+"stars": 39456
 },
 "shareai-lab/kode-cli": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-11-02",
-"stars": 5237
+"stars": 5238
 },
 "showlab/computer_use_ootb": {
 "archived": false,
@@ -3015,13 +3015,13 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-05",
-"stars": 146924
+"stars": 147035
 },
 "significant-gravitas/autogpt": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 188284
+"pushed": "2026-12-06",
+"stars": 188302
 },
 "simon-he95/markstream-vue": {
 "archived": false,
@@ -3032,20 +3032,20 @@
 "simular-ai/agent-s": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 13115
+"pushed": "2026-12-06",
+"stars": 13121
 },
 "sirmalloc/ccstatusline": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-11-30",
-"stars": 13737
+"stars": 13741
 },
 "siteboon/claudecodeui": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-04",
-"stars": 14913
+"stars": 14924
 },
 "skalskip/awesome-chatgpt-code-interpreter-experiments": {
 "archived": false,
@@ -3056,32 +3056,32 @@
 "skyvern-ai/skyvern": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 23615
+"pushed": "2026-12-06",
+"stars": 23620
 },
 "slopus/happy": {
 "archived": false,
 "lang": "Swift",
-"pushed": "2026-12-05",
-"stars": 24978
+"pushed": "2026-12-06",
+"stars": 24987
 },
 "smtg-ai/claude-squad": {
 "archived": false,
 "lang": "Go",
 "pushed": "2026-11-13",
-"stars": 8925
+"stars": 8932
 },
 "songguoxs/gpt4o-image-prompts": {
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-01-08",
-"stars": 3897
+"stars": 3896
 },
 "songquanpeng/one-api": {
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-01-09",
-"stars": 37519
+"stars": 37526
 },
 "sourcegraph/awesome-code-ai": {
 "archived": true,
@@ -3104,32 +3104,32 @@
 "sst/models.dev": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 7845
+"pushed": "2026-12-06",
+"stars": 7852
 },
 "sst/opencode": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 231129
+"pushed": "2026-12-06",
+"stars": 231300
 },
 "stablyai/orca": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 157144
+"pushed": "2026-12-06",
+"stars": 158961
 },
 "stanfordnlp/dspy": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-03",
-"stars": 39377
+"stars": 39387
 },
 "startrail-org/pixelrag": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-03",
-"stars": 11404
+"stars": 11434
 },
 "steel-dev/awesome-web-agents": {
 "archived": false,
@@ -3141,7 +3141,7 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-05",
-"stars": 8064
+"stars": 8069
 },
 "stepfun-ai/step1x-edit": {
 "archived": false,
@@ -3153,37 +3153,37 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2025-01-18",
-"stars": 16467
+"stars": 16468
 },
 "stitionai/devika": {
 "archived": false,
 "lang": "Python",
 "pushed": "2025-09-25",
-"stars": 19545
+"stars": 19546
 },
 "stripe/agent-toolkit": {
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2026-12-04",
-"stars": 2114
+"stars": 2115
 },
 "superclaude-org/superclaude_framework": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-03",
-"stars": 23982
+"stars": 23984
 },
 "swe-agent/swe-agent": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-23",
-"stars": 20920
+"stars": 20927
 },
 "swe-bench/swe-bench": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-09-18",
-"stars": 6299
+"stars": 6303
 },
 "sweesama/readgzh": {
 "archived": false,
@@ -3195,7 +3195,7 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-05",
-"stars": 4474
+"stars": 4476
 },
 "t-lab-cuhksz/claude-code": {
 "archived": false,
@@ -3207,13 +3207,13 @@
 "archived": false,
 "lang": "Rust",
 "pushed": "2026-06-30",
-"stars": 33945
+"stars": 33941
 },
 "taishi-i/awesome-chatgpt-repositories": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-03",
-"stars": 3416
+"stars": 3417
 },
 "taranjeet/awesome-gpts": {
 "archived": false,
@@ -3230,20 +3230,20 @@
 "tashfeenahmed/freellmapi": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-04",
-"stars": 62383
+"pushed": "2026-12-05",
+"stars": 62742
 },
 "tatsu-lab/stanford_alpaca": {
 "archived": false,
 "lang": "Python",
 "pushed": "2024-07-17",
-"stars": 30211
+"stars": 30212
 },
 "tauricresearch/tradingagents": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-04",
-"stars": 125357
+"stars": 125509
 },
 "taxyai/browser-extension": {
 "archived": false,
@@ -3254,14 +3254,14 @@
 "tbphp/gpt-load": {
 "archived": false,
 "lang": "Go",
-"pushed": "2026-12-04",
-"stars": 7251
+"pushed": "2026-12-06",
+"stars": 7252
 },
 "tencent-hunyuan/hunyuanimage-3.0": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-06-23",
-"stars": 3315
+"stars": 3314
 },
 "tencentqqgylab/appagent": {
 "archived": false,
@@ -3278,14 +3278,14 @@
 "thedotmack/claude-mem": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 121800
+"pushed": "2026-12-06",
+"stars": 121907
 },
 "ther1d/shell_gpt": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-07-02",
-"stars": 12336
+"stars": 12337
 },
 "thinkinaixyz/deepchat": {
 "archived": false,
@@ -3303,7 +3303,7 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2024-08-13",
-"stars": 8800
+"stars": 8799
 },
 "thudm/glm-130b": {
 "archived": false,
@@ -3315,12 +3315,12 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-03",
-"stars": 1412
+"stars": 1417
 },
 "tigicion/dao-code": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
+"pushed": "2026-12-06",
 "stars": 788
 },
 "togethercomputer/openchatkit": {
@@ -3333,19 +3333,19 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-02-09",
-"stars": 12204
+"stars": 12203
 },
 "torantulino/auto-gpt": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 188284
+"pushed": "2026-12-06",
+"stars": 188302
 },
 "travisvn/awesome-claude-skills": {
 "archived": false,
 "lang": "",
 "pushed": "2026-04-28",
-"stars": 16010
+"stars": 16018
 },
 "trotsky1997/openfugu": {
 "archived": false,
@@ -3357,19 +3357,19 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-04",
-"stars": 6695
+"stars": 6697
 },
 "trycua/cua": {
 "archived": false,
 "lang": "Rust",
-"pushed": "2026-12-05",
-"stars": 34265
+"pushed": "2026-12-06",
+"stars": 34437
 },
 "trypromptly/llmstack": {
 "archived": false,
 "lang": "Python",
 "pushed": "2024-12-11",
-"stars": 2307
+"stars": 2306
 },
 "tura-ai/tura": {
 "archived": false,
@@ -3381,31 +3381,31 @@
 "archived": false,
 "lang": "Rust",
 "pushed": "2026-11-29",
-"stars": 194646
+"stars": 194636
 },
 "unclecode/crawl4ai": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-30",
-"stars": 88505
+"stars": 88554
 },
 "unslothai/unsloth": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 80930
+"pushed": "2026-12-06",
+"stars": 81366
 },
 "upstash/context7": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-04",
-"stars": 65908
+"pushed": "2026-12-05",
+"stars": 65956
 },
 "usestrix/strix": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 79172
+"stars": 79295
 },
 "usewhale/whale": {
 "archived": false,
@@ -3417,43 +3417,43 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-07-22",
-"stars": 5051
+"stars": 5052
 },
 "vercel-labs/agent-browser": {
 "archived": false,
 "lang": "Rust",
-"pushed": "2026-12-05",
-"stars": 55574
+"pushed": "2026-12-06",
+"stars": 55690
 },
 "vercel-labs/ai": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-04",
-"stars": 28378
+"pushed": "2026-12-06",
+"stars": 28394
 },
 "vercel-labs/ai-chatbot": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-11-03",
-"stars": 21091
+"stars": 21095
 },
 "vercel/ai": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-04",
-"stars": 28378
+"pushed": "2026-12-06",
+"stars": 28394
 },
 "vercel/eve": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 6212
+"pushed": "2026-12-06",
+"stars": 6217
 },
 "vision-cair/minigpt-4": {
 "archived": false,
 "lang": "Python",
 "pushed": "2024-09-02",
-"stars": 25541
+"stars": 25539
 },
 "visual-openllm/visual-openllm": {
 "archived": false,
@@ -3464,25 +3464,25 @@
 "vllm-project/vllm": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 98236
+"pushed": "2026-12-06",
+"stars": 98292
 },
 "volcengine/verl": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-04",
-"stars": 24464
+"stars": 24467
 },
 "voltagent/awesome-agent-skills": {
 "archived": false,
 "lang": "",
 "pushed": "2026-11-29",
-"stars": 37802
+"stars": 37850
 },
 "vostride/agent-qa": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-04",
+"pushed": "2026-12-05",
 "stars": 834
 },
 "wanshuiyin/anti-autoresearch": {
@@ -3495,12 +3495,12 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-02",
-"stars": 20440
+"stars": 20483
 },
 "weaviate/weaviate": {
 "archived": false,
 "lang": "Go",
-"pushed": "2026-12-05",
+"pushed": "2026-12-06",
 "stars": 16983
 },
 "web-arena-x/webarena": {
@@ -3513,25 +3513,25 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-12-04",
-"stars": 15871
+"stars": 15876
 },
 "wei-shaw/claude-relay-service": {
 "archived": false,
 "lang": "JavaScript",
-"pushed": "2026-12-05",
-"stars": 12852
+"pushed": "2026-12-06",
+"stars": 12851
 },
 "wei-shaw/sub2api": {
 "archived": false,
 "lang": "Go",
-"pushed": "2026-12-04",
-"stars": 47034
+"pushed": "2026-12-06",
+"stars": 47054
 },
 "wenda-llm/wenda": {
 "archived": false,
 "lang": "JavaScript",
 "pushed": "2025-01-23",
-"stars": 6129
+"stars": 6128
 },
 "wgwang/llms-in-china": {
 "archived": false,
@@ -3549,13 +3549,13 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-05",
-"stars": 6655
+"stars": 6657
 },
 "winfunc/opcode": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-11-06",
-"stars": 22487
+"stars": 22486
 },
 "wong2/awesome-mcp-servers": {
 "archived": false,
@@ -3567,19 +3567,19 @@
 "archived": false,
 "lang": "",
 "pushed": "2025-09-12",
-"stars": 8271
+"stars": 8270
 },
 "woop/rebuff": {
 "archived": true,
 "lang": "TypeScript",
 "pushed": "2024-08-07",
-"stars": 1532
+"stars": 1533
 },
 "wshobson/agents": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-12-02",
-"stars": 43231
+"stars": 43258
 },
 "wzpan/wukong-robot": {
 "archived": false,
@@ -3591,31 +3591,31 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-03",
-"stars": 9427
+"stars": 9428
 },
 "x1xhlol/system-prompts-and-models-of-ai-tools": {
 "archived": false,
 "lang": "",
 "pushed": "2026-10-12",
-"stars": 145030
+"stars": 145033
 },
 "xai-org/grok-1": {
 "archived": false,
 "lang": "Python",
 "pushed": "2024-08-30",
-"stars": 52260
+"stars": 52263
 },
 "xai-org/grok-build": {
 "archived": false,
 "lang": "Rust",
 "pushed": "2026-09-29",
-"stars": 28111
+"stars": 28134
 },
 "xiangsx/gpt4free-ts": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2024-09-04",
-"stars": 7633
+"stars": 7635
 },
 "xiaomimimo/mimo-code": {
 "archived": false,
@@ -3632,68 +3632,68 @@
 "xiaomingx/ai-money-maker-handbook": {
 "archived": false,
 "lang": "CSS",
-"pushed": "2026-12-05",
-"stars": 8828
+"pushed": "2026-12-06",
+"stars": 8861
 },
 "xlang-ai/osworld": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-11-29",
-"stars": 3286
+"stars": 3288
 },
 "xtekky/gpt4free": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-04",
-"stars": 67154
+"pushed": "2026-12-06",
+"stars": 67160
 },
 "xx025/carrot": {
 "archived": false,
 "lang": "",
-"pushed": "2026-11-30",
-"stars": 17255
+"pushed": "2026-12-06",
+"stars": 17257
 },
 "xytom/coding-tools-mcp": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-10-29",
-"stars": 1239
+"stars": 1240
 },
 "yangjianxin1/firefly": {
 "archived": false,
 "lang": "Python",
 "pushed": "2024-10-24",
-"stars": 6637
+"stars": 6638
 },
 "yc-duan/fastctx": {
 "archived": false,
 "lang": "Rust",
-"pushed": "2026-12-03",
-"stars": 1559
+"pushed": "2026-12-06",
+"stars": 1560
 },
 "yc-software/qm": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 16307
+"pushed": "2026-12-06",
+"stars": 16381
 },
 "yeachan-heo/oh-my-claudecode": {
 "archived": false,
 "lang": "TypeScript",
-"pushed": "2026-12-05",
-"stars": 41215
+"pushed": "2026-12-06",
+"stars": 41225
 },
 "yidadaa/chatgpt-next-web": {
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-10-20",
-"stars": 88982
+"stars": 88984
 },
 "ymcui/chinese-llama-alpaca": {
 "archived": false,
 "lang": "Python",
 "pushed": "2026-04-19",
-"stars": 18914
+"stars": 18915
 },
 "yoheinakajima/babyagi": {
 "archived": false,
@@ -3711,7 +3711,7 @@
 "archived": false,
 "lang": "TypeScript",
 "pushed": "2026-11-28",
-"stars": 13944
+"stars": 13949
 },
 "young-geng/easylm": {
 "archived": false,
@@ -3741,12 +3741,12 @@
 "archived": false,
 "lang": "",
 "pushed": "2026-11-14",
-"stars": 5618
+"stars": 5621
 },
 "yzfly/awesome-dsh-skills": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
+"pushed": "2026-12-06",
 "stars": 40
 },
 "yzfly/awesome-multimodal-prompts": {
@@ -3759,7 +3759,7 @@
 "archived": false,
 "lang": "Jupyter Notebook",
 "pushed": "2026-09-11",
-"stars": 12772
+"stars": 12774
 },
 "yzfly/my-awesomes-collection": {
 "archived": false,
@@ -3782,8 +3782,8 @@
 "zhayujie/chatgpt-on-wechat": {
 "archived": false,
 "lang": "Python",
-"pushed": "2026-12-05",
-"stars": 48232
+"pushed": "2026-12-06",
+"stars": 48248
 },
 "zho-zho-zho/nano-bananary": {
 "archived": false,
@@ -3801,7 +3801,7 @@
 "archived": false,
 "lang": "Python",
 "pushed": "2026-09-22",
-"stars": 8417
+"stars": 8416
 },
 "zilliztech/gptcache": {
 "archived": false,
