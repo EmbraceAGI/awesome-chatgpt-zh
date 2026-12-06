@@ -316,6 +316,7 @@ https://github.com/whoiskatrin/chart-gpt
 | [opencommit](https://github.com/di-sukharev/opencommit) | ![GitHub Repo stars](https://badgen.net/github/stars/di-sukharev/opencommit) | Auto-generate commit messages with AI. | 用 LLM 一秒生成规范的 Git commit message |
 | [sqlchat](https://github.com/sqlchat/sqlchat) | ![GitHub Repo stars](https://badgen.net/github/stars/sqlchat/sqlchat) | Chat-based SQL client. | 用自然语言查询和管理数据库 |
 | [jupyter-ai](https://github.com/jupyterlab/jupyter-ai) | ![GitHub Repo stars](https://badgen.net/github/stars/jupyterlab/jupyter-ai) | A generative AI extension for JupyterLab. | JupyterLab 官方 AI 扩展，把 AI Agent 接入计算笔记本 |
+| [openrouter-llm-pricing-mcp](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) | ![GitHub Repo stars](https://badgen.net/github/stars/theluckystrike/openrouter-llm-pricing-mcp) | Zero-key MCP server for live OpenRouter LLM pricing, model catalog, and context window comparison. | 零 API Key 的开源 MCP 服务，实时查询 OpenRouter 大模型价格、上下文窗口与模型目录 |
 
 #### [OpenGPT](https://open-gpt.app/)
 
