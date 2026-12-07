@@ -96,6 +96,7 @@
 - [flowith](https://flowith.io) — 基于二维画布的 AI 工作空间，可同时与多个模型协作深度工作。
 - [Napkin AI](https://www.napkin.ai) — 把文字一键转为信息图与可视化图表的 AI 工具。
 - [Otter.ai](https://otter.ai) — 实时会议转录与摘要 AI，自动生成纪要、洞察与行动项。
+- [XYUtil AI 工具箱与 Agent 原理指南](https://www.xyutil.com/ai-tools/zh/) — 免费纯本地浏览器端 AI 工程实用工具集（含 Token 计数、主流大模型 API 成本对比计算器、Prompt 模板、JSON Schema 构建器及图解式《AI Agent 原理与实战指南》），免注册、数据不上传服务器。
 
 ### [AI 研究所](https://www.aiyjs.com/)
 
