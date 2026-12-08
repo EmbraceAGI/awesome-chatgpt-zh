@@ -76,6 +76,7 @@
 | PlaceCall | [链接](https://voygr.tech/placecall/) | 让 AI 智能体替你给美国商家拨打真实电话（订位、预约、咨询、询价）：能走 IVR 语音菜单、等待和转接，通话中可回头向你确认问题，结束后返回结构化结果、通话转录与录音；提供 REST API、远程 MCP 服务器和 Agent Skill，付费 API，按通话结果计费 |
 | ReadGZH | [链接](https://readgzh.site) ・[GitHub](https://github.com/sweesama/readgzh) | 粘贴微信公众号文章链接，生成 AI 可直接读取的精简页面或 Markdown，解决 ChatGPT / Claude 等读不到公众号文章的问题；提供 REST API 与 MCP，开源（AGPL-3.0），托管服务按积分计费，缓存文章不扣积分 |
 | AI观潮 | [链接](https://aiguanchao.com/) | AI 新闻精选站：每天从上千个信息源的几千条 AI、科技和时事新闻里挑出值得看的，附中文总结和原文链接；另有早晚两期 AI 日报、热门事件追踪和大模型排行榜，网页和 RSS 免费 |
+| Native AI Coordinator | [链接](https://github.com/hejiaz/native-ai-coordinator) | 开源免费的 macOS 应用（Apache-2.0）：一个任务只说一次，由你选定的一个 AI 当 planner，把整块工作分给你已订阅的 ChatGPT、Claude、Gemini、Grok、Kimi、GLM、DeepSeek 网页版或 Claude Code、Codex、Antigravity 中的会话，结果以文件在你的文件夹里传递，它看完每步结果再决定下一步；走各家官方网页和客户端、你自己的订阅，不用 API Key，可用手机远程查看和操作 |
 
 ### ChatGPT 学习英语
 
