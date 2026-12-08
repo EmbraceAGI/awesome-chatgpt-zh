@@ -37,6 +37,7 @@
 - [文心一格](https://yige.baidu.com) — 百度的 AI 艺术创作平台，支持多种风格、对新手友好。
 - [remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) — 开源 CLI / Python 库，用于去除图片中的可见与隐形 AI 水印（如 Gemini/Nano Banana sparkle、SynthID）及来源元数据（C2PA、EXIF、IPTC）。
 - [Kid Story](https://aikidstory.app) — 面向 2–6 岁儿童家庭的 AI 绘本生成工具，上传玩具照片生成可复用角色设定图以保持整书跨页角色一致，支持水彩/蜡笔/油画棒画风与打印级 PDF 导出。
+- [帧灵 FrameSprite](https://cn.framesprite.com/) — 面向 2D 游戏开发的 AI 角色序列帧动画与 Sprite Sheet 制作平台，支持单图生成多动作动画、透明抠图及浏览器免登录切图工具（海外站：[framesprite.com](https://www.framesprite.com/)）。
 
 ### AI 视频生成
 
