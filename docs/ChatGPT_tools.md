@@ -58,6 +58,7 @@
 | GPTs / GPT Store | [链接](https://chatgpt.com/gpts) | OpenAI 官方应用商店，无需写代码即可创建和分享定制版 ChatGPT，覆盖海量场景 |
 | Perplexity | [链接](https://www.perplexity.ai) | AI 搜索引擎，每条答案都带可点击出处，内置 Deep Research 与学术模式 |
 | ChatDOC | [链接](https://chatdoc.com) | 文档对话工具，支持 PDF/Word/EPUB/网页/扫描件，能定位原文出处、总结长文档 |
+| Dicta | [链接](https://actnow.dev/dicta) | 本地优先的 macOS 语音听写与智能改写工具，支持全局快捷键在任意输入框口述并自动润色，注重隐私保护 |
 | AskYourPDF | [链接](https://askyourpdf.com) | 老牌 PDF 对话应用，支持多格式上传后提问抽取要点 |
 | GPT Researcher | [链接](https://github.com/assafelovic/gpt-researcher) | 开源自主研究 Agent，自动联网检索、交叉验证并生成带引用的研究报告 |
 | STORM | [链接](https://storm.genie.stanford.edu) | 斯坦福开源知识整理系统，模拟多角色研究主题并生成维基式长文（附引用） |
