@@ -408,6 +408,7 @@ Chat-GPT 超级挂件，以侧边窗口的形式提供服务，可以在阅读�
 * [让 ChatGPT 联网: WebChatGPT](https://github.com/qunash/chatgpt-advanced)
 * [ChatShell（拾贝）](https://www.chatshellexport.com/)：在浏览器本地将 ChatGPT 对话导出为 PDF、DOCX、Markdown 和 JSON，支持批量导出并保留 LaTeX 公式、代码块与表格。
 * [Chat2Doc](https://chat2doc.net/zh)：Chrome 浏览器扩展，一键将 ChatGPT、Claude、Gemini、DeepSeek、Grok 对话导出为 PDF、Word、Markdown、JSON 和 CSV，保留代码块、表格与 LaTeX 公式；免费版每天 3 次导出，Pro 版解锁 Word 与无限导出。
+* [FolioMark](https://getfoliomark.com/zh/)（[GitHub](https://github.com/foliomark/foliomark)）：100% 浏览器本地零上传 AI 文档导出套件（Chrome 扩展 + 免安装网页版），支持将 NotebookLM、ChatGPT、DeepSeek、Claude 回答转为可双击编辑的 Word 原生公式（OMML `.docx`）、带 `=SUM()` 与前导零保护的 Excel（`.xlsx`）、思维导图及 AI 隐藏字符清洗；含永久免费额度与一次性买断 Pro。
 
 ### 更多工具
 
