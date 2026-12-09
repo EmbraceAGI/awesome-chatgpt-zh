@@ -65,6 +65,7 @@ Claude Code（Anthropic）与 Codex（OpenAI）是 2025–2026 年最主流的�
 | mattpocock/skills | [GitHub](https://github.com/mattpocock/skills) | TypeScript 名师 Matt Pocock 公开的个人 `.agents` 技能集（约 31 万 star） |
 | Spec Kit | [GitHub](https://github.com/github/spec-kit) | GitHub 官方的规格驱动开发（SDD）工具包，先写 spec 再让 Agent 实现，支持 Claude Code、Codex、Copilot 等 |
 | BMAD-METHOD | [GitHub](https://github.com/bmad-code-org/BMAD-METHOD) | 敏捷 AI 驱动开发方法：用分析师、PM、架构师、开发等多角色 Agent 走完整研发流程 |
+| AI-Driven Dev | [GitHub](https://github.com/ai-driven-dev/framework) | AI 驱动开发（AI-Driven Development）框架，帮助工程团队从想法推进到 PR 草稿：用 harness engineering 承载项目上下文，在新项目与遗留代码库中统一各 AI 编码工具的交付流程，支持 Claude Code、Cursor、GitHub Copilot、Codex 等（MIT） |
 | oh-my-claudecode | [GitHub](https://github.com/Yeachan-Heo/oh-my-claudecode) | 面向团队的 Claude Code 多智能体编排 |
 | wshobson/agents | [GitHub](https://github.com/wshobson/agents) | 跨 harness 的 Agent 插件市场，适用于 Claude Code、Codex、Cursor、OpenCode、Copilot 等 |
 | SuperClaude | [GitHub](https://github.com/SuperClaude-Org/SuperClaude_Framework) | 为 Claude Code 增加专用命令、认知角色与开发方法论的配置框架 |
