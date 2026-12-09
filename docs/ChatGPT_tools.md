@@ -408,6 +408,7 @@ Chat-GPT 超级挂件，以侧边窗口的形式提供服务，可以在阅读�
 * [让 ChatGPT 联网: WebChatGPT](https://github.com/qunash/chatgpt-advanced)
 * [ChatShell（拾贝）](https://www.chatshellexport.com/)：在浏览器本地将 ChatGPT 对话导出为 PDF、DOCX、Markdown 和 JSON，支持批量导出并保留 LaTeX 公式、代码块与表格。
 * [Chat2Doc](https://chat2doc.net/zh)：Chrome 浏览器扩展，一键将 ChatGPT、Claude、Gemini、DeepSeek、Grok 对话导出为 PDF、Word、Markdown、JSON 和 CSV，保留代码块、表格与 LaTeX 公式；免费版每天 3 次导出，Pro 版解锁 Word 与无限导出。
+* [Claudbar](https://claudbar.com)：Chrome 和 Firefox 浏览器侧边栏 AI 助手扩展，可就当前网页对话、总结和翻译，转换文件、编辑文档和制作演示文稿；内置 Agent 可浏览网页、点击和填写表单，在发送、发布或付款前会先征求用户同意；2.16 版新增在本机运行的 AI 朗读语音（基于 ONNX Runtime Web）和可连接的 MCP 服务器目录。
 
 ### 更多工具
 
