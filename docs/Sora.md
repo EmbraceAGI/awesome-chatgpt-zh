@@ -26,6 +26,12 @@
 | Google Veo | [链接](https://deepmind.google/models/veo/) | Google DeepMind 文生视频模型，Veo 3 起支持原生音频，最高 4K |
 | 即梦 Dreamina | [链接](https://jimeng.jianying.com/) | 字节跳动一站式 AI 创作平台，含视频生成与数字人 |
 
+### AI 视频运镜提示词与防废片工具
+
+| 工具 | 链接 | 简介 |
+| --- | --- | --- |
+| ShotGuard Studio | [在线工具](https://287523023qq-hue.github.io/ai-cinematic-skills/jimeng-zh.html) / [GitHub](https://github.com/287523023qq-hue/camera-prompt-quickcheck) | MIT 开源、纯浏览器本地运行的 AI 视频运镜物理体检与改写工具（适配 Sora、Veo、Runway、可灵、即梦、海螺），5 毫秒查出假变焦 2D 裁切与多轴运镜冲突，附 30+ 中英运镜词库与三端浏览器插件 |
+
 ### 研报（历史参考）
 
 * [2024AIGC视频生成：走向AI创生时代：视频生成的技术演进、范式重塑与商业化路径探索-甲子光年](files/2024AIGC视频生成：走向AI创生时代：视频生成的技术演进、范式重塑与商业化路径探索-甲子光年-2024.3-49页.pdf)
