@@ -54,6 +54,7 @@ Claude Code（Anthropic）与 Codex（OpenAI）是 2025–2026 年最主流的�
 | ccmanager | [GitHub](https://github.com/kbwo/ccmanager) | 编码 Agent 会话管理器，支持 Claude Code、Gemini CLI、Codex CLI、Cursor Agent 等 |
 | CodexMonitor | [GitHub](https://github.com/Dimillian/CodexMonitor) | 监控 Codex 任务运行状态的桌面小工具 |
 | cc-connect | [GitHub](https://github.com/chenhg5/cc-connect) | 把 Claude Code / Codex 等接入微信、飞书、钉钉、Telegram 等聊天软件 |
+| PzzaCode | [GitHub](https://github.com/pzzaworks/pzza-code) | 开源（MIT）macOS 网格终端管理器：每个格子运行一个 shell 或编程 Agent（Claude Code、Codex、Gemini CLI 等 29 种），背后是 tmux 会话；支持 git worktree 任务、多 Agent 同题竞赛（Best of N）、广播输入，以及通过 SSH 管理远程设备 |
 
 ## 工作流框架与方法论
 
