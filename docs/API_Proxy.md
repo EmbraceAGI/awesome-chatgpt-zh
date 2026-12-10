@@ -22,6 +22,7 @@
 | Higress | [GitHub](https://github.com/higress-group/higress) | 阿里开源的 AI 原生 API 网关，支持 LLM 代理、Token 限流、MCP 托管 |
 | uni-api | [GitHub](https://github.com/yym68686/uni-api) | 轻量的 LLM API 统一管理，一个配置文件聚合多个后端并负载均衡 |
 | freellmapi | [GitHub](https://github.com/tashfeenahmed/freellmapi) | 把 34 家免费 LLM 供应商、600+ 免费模型端点聚合到一个 `/v1` 接口，智能路由（适合个人尝鲜） |
+| LLM Proxy | [GitHub](https://github.com/zwldarren/llm-proxy) | 自托管 Python AI 网关（MIT）：兼容 OpenAI / Anthropic / Cohere 接口与跨协议转换，内置多用户预算、限流熔断、MCP 服务托管与 Vue 3 管理面板 |
 
 ## 订阅转 API / 编码 Agent 中转
 
