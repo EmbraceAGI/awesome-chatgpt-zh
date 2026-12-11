@@ -78,6 +78,7 @@
 | AI观潮 | [链接](https://aiguanchao.com/) | AI 新闻精选站：每天从上千个信息源的几千条 AI、科技和时事新闻里挑出值得看的，附中文总结和原文链接；另有早晚两期 AI 日报、热门事件追踪和大模型排行榜，网页和 RSS 免费 |
 | Slashspace | [链接](https://www.slashspace.ai/) | 本地优先的桌面 AI 研究画布（macOS / Windows / Linux）：任意对话都可分支，可把 PDF、网页、笔记和视频作为上下文，并排比较多个模型；支持自带 API Key 和 Ollama 本地模型。付费软件。 |
 | Adoree | [链接](https://adoree.ai) | 面向情侣和伴侣的 AI 关系助手：双方可以分别私下倾诉，它帮你把想说的话说清楚而不激化矛盾、理解对方的立场，并一起找到建设性的下一步 |
+| Ginta | [链接](https://ginta.app) | 面向小商家的 AI 建站工具：描述你的生意，一两分钟后就得到一个已上线的网站，自带联系表单、预约、网店（Stripe 收款）和博客；也可通过远程 MCP 服务器（`https://ginta.app/mcp`，OAuth 登录）在 Claude 或 ChatGPT 对话里直接建站和修改。闭源，有免费套餐（最多 20 个网站，带小的 "Made with Ginta" 标记），绑定自有域名需付费套餐 |
 
 ### ChatGPT 学习英语
 
