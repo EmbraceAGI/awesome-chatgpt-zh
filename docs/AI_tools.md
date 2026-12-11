@@ -102,6 +102,7 @@
 - [Napkin AI](https://www.napkin.ai) — 把文字一键转为信息图与可视化图表的 AI 工具。
 - [Otter.ai](https://otter.ai) — 实时会议转录与摘要 AI，自动生成纪要、洞察与行动项。
 - [Plainsay](https://plainsay.app) — MIT 开源的 Apple Silicon 原生 macOS 菜单栏语音听写工具，支持本地 WhisperKit 与 NVIDIA Parakeet TDT v3 离线识别及可选 AI 润色。
+- [PromptMask](https://juanwar89.github.io/promptmask/) — MIT 开源的纯浏览器本地提示词脱敏工具（[GitHub](https://github.com/Juanwar89/promptmask)），在粘贴到 ChatGPT / Claude / Gemini 前自动将 API Key、`.env` 密钥、邮箱与税号替换为可逆占位符，一键还原原文，零数据上传。
 
 ### [AI 研究所](https://www.aiyjs.com/)
 
