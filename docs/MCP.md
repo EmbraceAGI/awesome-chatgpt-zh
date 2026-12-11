@@ -91,6 +91,7 @@ MCP（Model Context Protocol，模型上下文协议）是 Anthropic 于 2024 �
 |OpenOSINT|[GitHub](https://github.com/OpenOSINT/OpenOSINT)|AI 驱动的 OSINT 情报 Agent（MIT），19 个工具，提供 REPL、MCP server 与 CLI 三种用法。|
 |Serply MCP|[链接](https://serply.io/mcp)|Serply 托管的搜索与抓取 MCP，14 个工具覆盖 Google、Bing、Amazon、Reddit 与网页抓取；多数返回 Markdown，地图返回结构化数据；端点 api.serply.io/mcp，以 X-Api-Key 鉴权，提供免费额度且无需信用卡。|
 |Global law|[GitHub](https://github.com/lexifina/global-law)|Lexifina 托管的只读法律 MCP，以带日期的历史提供 200 多个国家的立法：可读取任一条款在任意日期的文本、查看由哪部法律在何时修改、对比不同日期、检索一国法律并核对法律引注，每个回答都链接官方发布机构的原文；端点 global-law.lexifina.com/mcp（Streamable HTTP），18 个只读工具，无需账号、API Key 或鉴权。|
+|SearchApi MCP|[链接](https://www.searchapi.io/integrations/mcp)|SearchApi 托管的搜索 MCP，覆盖 Google（网页、地图、购物、航班、酒店、新闻、学术、图片、招聘、趋势）、Bing、YouTube、Amazon 等 100+ 搜索引擎，统一返回结构化 JSON；端点 www.searchapi.io/mcp（Streamable HTTP），支持 OAuth 或 X-MCP-Token 鉴权。|
 
 ### MCP Servers — 云平台与第三方官方服务
 
