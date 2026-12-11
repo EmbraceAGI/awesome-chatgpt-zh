@@ -129,6 +129,7 @@
 |[Qwen2.5](https://github.com/QwenLM/Qwen2.5) | ![GitHub Repo stars](https://badgen.net/github/stars/QwenLM/Qwen2.5) | 阿里云通义千问团队开发的大语言模型系列。包含0.5B、1.8B、4B、7B、14B、72B等多种规模，每个规模都提供Base和Chat版本。 |支持中英等多语言，适用场景从移动设备到企业级高性能部署|
 |[SmolLM](https://huggingface.co/collections/HuggingFaceTB/smollm-6695016cad7167254ce15966) | - | 轻量级语言模型系列，包含135M、360M和1.7B三种规模，每种规格都提供base和instruct版本。开源了训练语料库。 |特别优化用于移动设备和WebGPU运行，支持浏览器中直接运行demo|
 |[OpenTihui](https://github.com/cyyself/OpenTihui) | ![GitHub Repo stars](https://badgen.net/github/stars/cyyself/OpenTihui) | on-device LLM for iOS with keyboard shortcuts. |在 iPhone / iPad 本地运行 LLM 的 iOS 应用（Swift，MIT），离线推理、隐私不出端，并支持通过键盘快捷方式随处调用模型。|
+|[Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) | ![GitHub Repo stars](https://badgen.net/github/stars/off-grid-ai/OGAM) | Offline AI on iPhone and Android: local LLM chat, vision, speech-to-text and image generation. |在 iPhone 和 Android 上离线运行大模型的应用（React Native，MIT）：本地 GGUF 模型对话、看图理解、Whisper 语音转文字、Stable Diffusion 生图和工具调用，无需账号，数据不出设备；另有付费 Pro 版。|
 
 
 ### 自由不受限制模型
