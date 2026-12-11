@@ -93,6 +93,7 @@ MCP（Model Context Protocol，模型上下文协议）是 Anthropic 于 2024 �
 |Serply MCP|[链接](https://serply.io/mcp)|Serply 托管的搜索与抓取 MCP，14 个工具覆盖 Google、Bing、Amazon、Reddit 与网页抓取；多数返回 Markdown，地图返回结构化数据；端点 api.serply.io/mcp，以 X-Api-Key 鉴权，提供免费额度且无需信用卡。|
 |Global law|[GitHub](https://github.com/lexifina/global-law)|Lexifina 托管的只读法律 MCP，以带日期的历史提供 200 多个国家的立法：可读取任一条款在任意日期的文本、查看由哪部法律在何时修改、对比不同日期、检索一国法律并核对法律引注，每个回答都链接官方发布机构的原文；端点 global-law.lexifina.com/mcp（Streamable HTTP），18 个只读工具，无需账号、API Key 或鉴权。|
 |SearchApi MCP|[链接](https://www.searchapi.io/integrations/mcp)|SearchApi 托管的搜索 MCP，覆盖 Google（网页、地图、购物、航班、酒店、新闻、学术、图片、招聘、趋势）、Bing、YouTube、Amazon 等 100+ 搜索引擎，统一返回结构化 JSON；端点 www.searchapi.io/mcp（Streamable HTTP），支持 OAuth 或 X-MCP-Token 鉴权。|
+|CleanTranscript MCP|[链接](https://cleantranscript.com/mcp)|CleanTranscript 托管的免费远程 YouTube 字幕与逐字稿 MCP 服务器（`https://cleantranscript.com/mcp`，Streamable HTTP），提供 `get_youtube_transcript`、`find_in_transcript`、`get_video_transcript_metadata` 三个只读工具，支持 YouTube/Shorts 去时间戳提取、关键词定位与 `youtu.be/?t=` 跳转链接；免登录免 API Key，免费额度每日 10 条独立视频（7 天边缘缓存不重复扣额），配套 MIT 开源 CLI 见 [GitHub](https://github.com/zhaolinnan12/youtube-transcript-toolkit)。|
 
 ### MCP Servers — 云平台与第三方官方服务
 
