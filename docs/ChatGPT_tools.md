@@ -77,6 +77,7 @@
 | ReadGZH | [链接](https://readgzh.site) ・[GitHub](https://github.com/sweesama/readgzh) | 粘贴微信公众号文章链接，生成 AI 可直接读取的精简页面或 Markdown，解决 ChatGPT / Claude 等读不到公众号文章的问题；提供 REST API 与 MCP，开源（AGPL-3.0），托管服务按积分计费，缓存文章不扣积分 |
 | AI观潮 | [链接](https://aiguanchao.com/) | AI 新闻精选站：每天从上千个信息源的几千条 AI、科技和时事新闻里挑出值得看的，附中文总结和原文链接；另有早晚两期 AI 日报、热门事件追踪和大模型排行榜，网页和 RSS 免费 |
 | Slashspace | [链接](https://www.slashspace.ai/) | 本地优先的桌面 AI 研究画布（macOS / Windows / Linux）：任意对话都可分支，可把 PDF、网页、笔记和视频作为上下文，并排比较多个模型；支持自带 API Key 和 Ollama 本地模型。付费软件。 |
+| Adoree | [链接](https://adoree.ai) | 面向情侣和伴侣的 AI 关系助手：双方可以分别私下倾诉，它帮你把想说的话说清楚而不激化矛盾、理解对方的立场，并一起找到建设性的下一步 |
 
 ### ChatGPT 学习英语
 
