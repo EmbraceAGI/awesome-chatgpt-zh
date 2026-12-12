@@ -111,6 +111,12 @@ MCP（Model Context Protocol，模型上下文协议）是 Anthropic 于 2024 �
 |Mint MCP（官方）|[链接](https://docs.mint.gg/integrations/mcp)|Mint 官方托管的远程 MCP 服务器（`https://mcp.mint.gg/mcp`，Streamable HTTP）：根据文本或参考图生成、审阅和修改 3D 模型并获取 GLB 文件；需登录 Mint 账号，生成会消耗 Credits。|
 |CorpusIQ|[链接](https://www.corpusiq.io/)|托管的远程 MCP 服务器，连接 Stripe、GA4、Shopify、QuickBooks、HubSpot 等 40+ 经营数据源，在 Claude、ChatGPT、Cursor 中用自然语言查询收入、订单、客户等数据；闭源商业服务，文档见 [GitHub](https://github.com/CorpusIQ/corpusiq-docs)。|
 
+### MCP Servers — 区块链与加密资产
+
+|名称|链接|中文简介|
+|---|---|---|
+|AutoCat Scan|[GitHub](https://github.com/ij8055563-wq/Autocat-mec)|本地 stdio MCP 服务器（JavaScript，MIT，只读，无需 API Key 或钱包）：输入 Solana 代币地址即可返回价格、流动性、mint / freeze 权限、持仓集中度与 RugCheck 风险评分，并把 50 种常见 Solana / Anchor 错误翻译成原因与下一步；用 `npx` 一行安装，Claude、Cursor、Codex 等 MCP 客户端都能接入。|
+
 ### MCP Servers — 知识与记忆
 
 |名称|链接|中文简介|
