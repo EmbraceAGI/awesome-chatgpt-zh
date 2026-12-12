@@ -21,6 +21,7 @@
 | pi-feishu-lark | [GitHub](https://github.com/AX1202/pi-feishu-lark) | 把 pi 接入飞书 / Lark 的连接器扩展，扫码建 bot，私聊 / 群聊 / 话题各开独立 pi 会话，支持文件附件与模型切换 |
 | pi-omplike-advisor | [GitHub](https://github.com/pasky/pi-omplike-advisor) | pi 扩展：常驻一个「第二模型」在每一轮 review 主 Agent 的工作，并把精简建议内联注入对话，相当于给编码 Agent 配一名实时结对审查者（TypeScript） |
 | mu | [GitHub](https://github.com/qybaihe/mu) ・[官网](https://usemu.dev/) | 基于 pi 的开源编程 Agent，有命令行和桌面端（macOS、Windows、Linux）。一个小而快的判定模型在 40 个判定点上替大模型做例行决定：哪些工具输出进上下文、命令是否安全、活是否真的做完、网页和 MCP 结果里有没有提示注入；判定模型可以用云端的 Jev，也可以在 Apple 芯片的 Mac 上本地运行 mude 1.0。Terminal-Bench 2.1 上同一模型、同一批任务，mu 的尝试通过率 68.2%，pi 为 58.7%（MIT） |
+| **pi-coding-harness** | [GitHub](https://github.com/0xZeus1111/pi-coding-harness) | 面向 pi coding agent 的开源质量闸门模板（社区模板，MIT）：把"任务完成"从 agent 的一句话变成机器判定——`verify.sh` 退出码是唯一口径，agent 想跳过验证直接收工会被钩子在停下前强制补跑全量验证；待确认清单没有人类逐条答复，源码文件不让编辑（HC-GATE）；qa / code-reviewer 只读子代理交叉验收"自述 vs 证据"；说一声"记坑"，检测命令自动注册进验证矩阵，同类问题复发即构建失败。零第三方依赖，`npx` 一行装到任意 git 仓库；引擎只认"命令 + 退出码"，Shell/Go/JS 项目跑同一套机制。本仓库自身即运行在这套闸门上，32 组验收测试钉住拦截行为 |
 | cc-connect | [GitHub](https://github.com/chenhg5/cc-connect) | 通用桥接器（约 1.2 万 star），把 Claude Code / Codex / pi 等编码 Agent 接入微信、企业微信、飞书、QQ、钉钉等国内 IM |
 | OpenCode | [GitHub](https://github.com/sst/opencode) | SST 团队出品的开源终端编码 Agent（Go），客户端-服务端架构，支持 75+ 模型 |
 | Crush | [GitHub](https://github.com/charmbracelet/crush) | Charm 出品的"颜值派"终端编码 Agent，基于 TUI，支持多模型、LSP 与 MCP |
