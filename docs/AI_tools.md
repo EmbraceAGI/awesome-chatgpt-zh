@@ -23,6 +23,7 @@
 - [LLocalSearch](https://github.com/nilsherzig/LLocalSearch) — 完全本地运行的开源 AI 搜索聚合器，用 LLM 智能体链回答问题并展示推理进度，无需 OpenAI/Google API key。
 
 - [AiMovieFinder](https://www.aimoviefinder.com) — 免费、无需注册的 AI 找电影工具，可根据截图、场景、台词、剧情、演员、歌曲、海报或视频片段识别电影。
+- [WinkLingo](https://winklingo.com/zh) : 免费 AI 影视台词与 YouTube 英语原声语料搜索引擎（覆盖 3.3 亿+ YouTube 口语台词与 180 万+ 影视对白片段），支持中文语义反查地道英文、4 国口音影子跟读及免费 YouTube 双语字幕浏览器插件。
 ### AI 绘画/图像
 
 > 更完整的生图模型、开源工具与提示词合集见 [AI 生图指南](Image_Generation.md)。
