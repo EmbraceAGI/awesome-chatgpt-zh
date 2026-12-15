@@ -102,6 +102,7 @@
 - [Napkin AI](https://www.napkin.ai) — 把文字一键转为信息图与可视化图表的 AI 工具。
 - [Otter.ai](https://otter.ai) — 实时会议转录与摘要 AI，自动生成纪要、洞察与行动项。
 - [Plainsay](https://plainsay.app) — MIT 开源的 Apple Silicon 原生 macOS 菜单栏语音听写工具，支持本地 WhisperKit 与 NVIDIA Parakeet TDT v3 离线识别及可选 AI 润色。
+- [SeedTopic](https://seedtopic.com/home) — 自助式 Reddit 社区营销与免费实时品牌诊断平台，提供版规预检、定时发帖、4 档留存质保（48h/7d/14d/30d）及 7 语 OpenAPI 3.1 客户 REST API（[API 文档](https://seedtopic.com/api-docs)）。
 
 ### [AI 研究所](https://www.aiyjs.com/)
 
