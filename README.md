@@ -165,6 +165,7 @@ GPT Image 2、Nano Banana、Seedream、Midjourney、FLUX.2 等闭源模型，Qwe
 - [Simon-He95](https://github.com/Simon-He95)
 - [cf-jx](https://github.com/cf-jx)
 - [reacher-z](https://github.com/reacher-z)
+- [Teleion Org Brain](https://app.teleionlabs.com/mcp/v1) - Revision-locked Org Brain MCP server (OAuth 2.1 + PKCE, 3.9 KB schema, `-96.6%` prompt tokens, automatic `HOLD_PENDING_DRAFT` safety gate) with MIT multi-host plugin ([repo](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin)).
 
 完整名单见 [Contributors 页面](https://github.com/EmbraceAGI/awesome-chatgpt-zh/graphs/contributors)。
 
