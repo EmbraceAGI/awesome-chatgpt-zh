@@ -97,3 +97,4 @@ DeepSeek 官方 Agent 框架 [deepseek-harness（dsh）](DeepSeek.md#deepseek-ha
 |Claude Skills are awesome, maybe a bigger deal than MCP|[链接](https://simonwillison.net/2025/Oct/16/claude-skills/)|Simon Willison 的经典文章，论证 Skills 比 MCP 更轻量高效，入门必读。|
 |Skills explained（官方对比）|[链接](https://claude.com/blog/skills-explained)|官方文章，系统对比 Skills 与 Prompts、Projects、MCP、Subagents 的区别与适用场景。|
 |Understanding Claude Code's Full Stack: MCP, Skills, Subagents, Hooks|[链接](https://alexop.dev/posts/understanding-claude-code-full-stack/)|全面梳理 Claude Code 技术栈中 MCP、Skills、子代理与 Hooks 的关系。|
+|Claude finance plugin: every skill explained, with prompts|[链接](https://agentsfinance.io/entries/guide-claude-finance-plugin-skills-prompts-2026/)|Agents Finance 逐一讲解 Anthropic 开源财务插件（Claude Cowork / Claude Code）的 8 个 Skills：记账分录、对账、财务报表、差异分析、SOX 测试等，附安装步骤、每个技能的示例提示词与局限说明（英文）。|
