@@ -136,6 +136,7 @@ MCP（Model Context Protocol，模型上下文协议）是 Anthropic 于 2024 �
 |punkpeye/awesome-mcp-servers|[GitHub](https://github.com/punkpeye/awesome-mcp-servers)|星标最高的 MCP 服务器精选列表，社区事实标准目录。|
 |wong2/awesome-mcp-servers|[GitHub](https://github.com/wong2/awesome-mcp-servers)|高质量精选 MCP 服务器列表，按类别清晰组织。|
 |appcypher/awesome-mcp-servers|[GitHub](https://github.com/appcypher/awesome-mcp-servers)|另一份广受欢迎的 MCP 服务器精选清单。|
+|open-lists/awesome-mcp-servers|[GitHub](https://github.com/open-lists/awesome-mcp-servers)|按 AI 客户端能访问的资源（文件、数据库、浏览器、开发工具等）分组的开源 MCP 服务器精选列表，逐条筛选，CC0 协议。|
 |Smithery|[链接](https://smithery.ai)|拥有数千服务器的 MCP 市场，界面类应用商店，支持一键安装与托管远程服务器。|
 |mcp.so|[链接](https://mcp.so)|收录上万社区提交服务器的目录，第三方工具覆盖广。|
 |Glama MCP|[链接](https://glama.ai/mcp/servers)|体量最大的目录之一，带可视化预览，每日更新。|
