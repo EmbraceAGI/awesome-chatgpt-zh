@@ -73,6 +73,7 @@
 - [Grammarly](https://www.grammarly.com) — 跨平台英文写作助手，专注语法纠错与表达润色。
 - [copy.ai](https://www.copy.ai) — 擅长批量生成营销文案、邮件与广告变体的 AI 写作工具。
 - [秘塔写作猫](https://xiezuocat.com) — 国产中文写作助手，主打纠错、改写与全文润色。
+- [Foreverse](https://foreverse.app) — 原生安卓/iOS AI 小说分支续写阅读器与免 Termux 手机酒馆（SillyTavern 兼容）客户端，支持角色卡/世界书/预设/正则与 60+ 供应商自带 API Key（BYOK），另提供免费浏览器本地角色卡工具箱（[Foreverse Labs](https://foreverse.app/labs)）。
 
 ### AI PPT/设计
 
