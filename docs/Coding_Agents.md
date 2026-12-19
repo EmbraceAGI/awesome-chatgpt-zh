@@ -21,6 +21,7 @@
 | pi-feishu-lark | [GitHub](https://github.com/AX1202/pi-feishu-lark) | 把 pi 接入飞书 / Lark 的连接器扩展，扫码建 bot，私聊 / 群聊 / 话题各开独立 pi 会话，支持文件附件与模型切换 |
 | pi-omplike-advisor | [GitHub](https://github.com/pasky/pi-omplike-advisor) | pi 扩展：常驻一个「第二模型」在每一轮 review 主 Agent 的工作，并把精简建议内联注入对话，相当于给编码 Agent 配一名实时结对审查者（TypeScript） |
 | mu | [GitHub](https://github.com/qybaihe/mu) ・[官网](https://usemu.dev/) | 基于 pi 的开源编程 Agent，有命令行和桌面端（macOS、Windows、Linux）。一个小而快的判定模型在 40 个判定点上替大模型做例行决定：哪些工具输出进上下文、命令是否安全、活是否真的做完、网页和 MCP 结果里有没有提示注入；判定模型可以用云端的 Jev，也可以在 Apple 芯片的 Mac 上本地运行 mude 1.0。Terminal-Bench 2.1 上同一模型、同一批任务，mu 的尝试通过率 68.2%，pi 为 58.7%（MIT） |
+| pi-coding-harness | [GitHub](https://github.com/0xZeus1111/pi-coding-harness) | 一套为 AI Coding Agent 设计的工程化 Harness：通过行为约束（未经人工逐项批准，HC-GATE 拦截源码编辑）、自动化验证（`deliver.sh` 退出码是"完成"的唯一口径）、独立代码审查（qa / code-reviewer 只读子代理交叉验收"自述 vs 证据"）与两道人工审批，减少模型幻觉与错误交付，让每一次代码交付都有据可查——模型定上限，harness 定下限（MIT，零第三方依赖，`npx -y pi-coding-harness` 一行装到任意 git 仓库，Shell/Go/JS 通用；附 46 秒真实会话实录与 50 组行为测试） |
 | cc-connect | [GitHub](https://github.com/chenhg5/cc-connect) | 通用桥接器（约 1.2 万 star），把 Claude Code / Codex / pi 等编码 Agent 接入微信、企业微信、飞书、QQ、钉钉等国内 IM |
 | OpenCode | [GitHub](https://github.com/sst/opencode) | SST 团队出品的开源终端编码 Agent（Go），客户端-服务端架构，支持 75+ 模型 |
 | Crush | [GitHub](https://github.com/charmbracelet/crush) | Charm 出品的"颜值派"终端编码 Agent，基于 TUI，支持多模型、LSP 与 MCP |
