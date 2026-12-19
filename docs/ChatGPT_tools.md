@@ -81,6 +81,7 @@
 | Ginta | [链接](https://ginta.app) | 面向小商家的 AI 建站工具：描述你的生意，一两分钟后就得到一个已上线的网站，自带联系表单、预约、网店（Stripe 收款）和博客；也可通过远程 MCP 服务器（`https://ginta.app/mcp`，OAuth 登录）在 Claude 或 ChatGPT 对话里直接建站和修改。闭源，有免费套餐（最多 20 个网站，带小的 "Made with Ginta" 标记），绑定自有域名需付费套餐 |
 | QuestionPunk | [链接](https://www.questionpunk.com/) | 问卷与 AI 访谈工具：可以做普通问卷，也可以让 AI 用语音或文字访谈受访者，并根据回答追问；结果可看报告和交叉表。提供远程 MCP 服务器，连上后可在 ChatGPT 或 Claude 里起草问卷、发布，授权后查看结果 |
 | Off Grid AI Desktop | [链接](https://getoffgridai.co) ・[GitHub](https://github.com/off-grid-ai/OGAD) | macOS / Windows / Linux 桌面应用：在本机运行的私有 AI 助手，支持本地模型对话、图片和视频生成、文件搜索、MCP 工具和 Whisper 语音转文字，并提供兼容 OpenAI 的本地 API；不走云端，无需账号。核心开源（AGPL-3.0），另有一次性买断的 Pro 版 |
+| Rapid-MLX | [链接](https://rapidmlx.com) ・[GitHub](https://github.com/raullenchai/Rapid-MLX) | 在 Apple Silicon Mac 上本地运行大模型的推理服务（基于 Apple MLX）：同时提供兼容 OpenAI 和 Anthropic 的本地 API，可接 Claude Code 等编程 Agent 和各类聊天客户端；有命令行和原生 macOS 桌面应用。开源（Apache-2.0），默认开启匿名使用统计，可关闭 |
 
 ### ChatGPT 学习英语
 
