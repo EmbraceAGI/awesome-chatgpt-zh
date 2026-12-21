@@ -96,3 +96,4 @@ Claude Code（Anthropic）与 Codex（OpenAI）是 2025–2026 年最主流的�
 | awesome-claude-code | [GitHub](https://github.com/hesreallyhim/awesome-claude-code) | 高人气 Claude Code 资源合集 |
 | Codex 橙皮书 | [GitHub](https://github.com/bozhouDev/codex-orange-book) | 非官方 Codex 中文使用指南 |
 | ai-guide | [GitHub](https://github.com/liyupi/ai-guide) | 鱼皮的中文 Vibe Coding 零基础教程，涵盖 Claude Code / Codex / Cursor |
+| Gold VM Manager | [官网](https://goldvmmanager.com/) · [GitHub](https://github.com/wbw20000/gold-vm-manager) | macOS 原生应用，把 Claude Code / Codex 装进隔离的 Apple Silicon 虚拟机运行：独立环境、独立代理出口、独立文件，宿主机零污染；免费开源底座 v1.7.20（Mac + Win），另有 $29 买断的 Small C 子智能体，一句话派单接入 Codex / Antigravity / DeepSeek Harness 等任意 Agent 系统 |
