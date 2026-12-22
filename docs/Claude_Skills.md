@@ -62,6 +62,7 @@ Claude Skills（Agent Skills）是 Anthropic 推出的让 AI 智能体按需加�
 |firecrawl/anydoc（skill）|[GitHub](https://github.com/firecrawl/anydoc)|Firecrawl 的文档转 Markdown 库以 Agent Skill 形式分发，让 Agent 直接读懂 Word / PPT / Excel / PDF / EPUB。|
 |Finderchangchang/brewreel|[GitHub](https://github.com/Finderchangchang/brewreel)|精酿 BrewReel：让 DeepSeek 等低成本模型也能做竖版宣传片的 Agent Skill。写一份产品简报，模型选镜头、写文案，一条命令用 Remotion 渲染 1080×1920 成片；3 种风格配方、6 个行业包（内置广告法校验）、出片质检、中英双语（Apache-2.0）。|
 |krisyangdev/motionboard|[GitHub](https://github.com/krisyangdev/motionboard)|38 个发布片镜头的代码复刻（HyperFrames，MIT），附 agent skill，`npx skills add krisyangdev/motionboard` 安装后让 Claude Code 给你的产品做发布片。|
+|Tains-Max/orca-starter|[GitHub](https://github.com/Tains-Max/orca-starter)|始于 AI 新手用 Orca 趟出来的开源起步说明书与纯 Markdown 技能包（MIT，零常驻进程、零遥测，内含 `orca-starter` 与 `orca-for-everyone`）。支持 Orca、Claude Code、Codex、Cursor、Windsurf、Antigravity 及 ChatGPT / Claude / Gemini / DeepSeek 网页端，一句话零终端上手，涵盖 6 条工作法、6 条安全红线、先搜成熟 Skill 再动手、真实/共享额度速查与防踩坑持久化记忆（[官网](https://tains-max.github.io/orca-starter/)）。|
 
 ### DeepSeek Harness 技能生态
 
