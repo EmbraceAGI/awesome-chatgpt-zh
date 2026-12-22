@@ -111,6 +111,7 @@ GPT Image 2、Nano Banana、Seedream、Midjourney、FLUX.2 等闭源模型，Qwe
 ## [LLMs: 大模型](docs/LLMs.md)
 ## [AGI：通用人工智能之路](docs/AGI.md)
 ## [AI 生产力工具](docs/AI_tools.md)
+- [Image to Excel](https://imagetoexcel.io/image-to-text) - 免费在线 AI 图片转文字与表格 OCR 工具，支持将截图、发票和扫描件 PDF 导出为结构化 Excel 与 CSV。
 ## [AI 搞钱](docs/AI_money.md)
 ## [思考](docs/thinking.md)
 
