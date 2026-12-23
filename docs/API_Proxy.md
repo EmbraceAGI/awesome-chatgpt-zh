@@ -54,3 +54,5 @@
 | 硅基流动 SiliconFlow | [链接](https://siliconflow.cn/) | 国内模型推理云，开源模型 API 价格低，部分模型免费 |
 | Amazon Bedrock | [链接](https://aws.amazon.com/bedrock/) | AWS 托管的 Claude 等模型，Claude Code 原生支持 |
 | Google Vertex AI | [链接](https://cloud.google.com/vertex-ai) | Google Cloud 托管的 Gemini 与 Claude 模型，Claude Code 原生支持 |
+
+> 排查第三方中转的可用率与协议兼容性时，可参考开源审计工具 [zhongzhuancha-relay-audit](https://github.com/abcabc354/zhongzhuancha-relay-audit)（MIT，面向 OpenAI 兼容接口，优先探测 `/responses` 并自动回退 `/chat/completions`，检查流式、工具调用、结构化输出、视觉及协议契约与错误码，仅评估可用性与协议面，不认证底层模型身份）以及公开 72 小时可用率监测看板 [zhongzhuancha.com/transit](https://zhongzhuancha.com/transit)。
