@@ -108,3 +108,4 @@
 AI研究所：一个收录 AI 相关工具和AI资讯的中文网站
 
 ![ai_yjs](imgs/ai_yjs.jpg)
+- [LynxFlow AI 工具导航](https://www.lynxflow.co/) - 人工精选 410 款中英双语 AI 工具（20 个分类、每日巡检、开放 JSON API），配套双语深度技术博客 [blog.lynxflow.co](https://blog.lynxflow.co/)（含 Claude Code Computer Use 与 LoRA 微调实测）及每日快讯频道 [@Lx_groups](https://t.me/Lx_groups)。
