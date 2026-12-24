@@ -102,6 +102,7 @@
 - [Napkin AI](https://www.napkin.ai) — 把文字一键转为信息图与可视化图表的 AI 工具。
 - [Otter.ai](https://otter.ai) — 实时会议转录与摘要 AI，自动生成纪要、洞察与行动项。
 - [Plainsay](https://plainsay.app) — MIT 开源的 Apple Silicon 原生 macOS 菜单栏语音听写工具，支持本地 WhisperKit 与 NVIDIA Parakeet TDT v3 离线识别及可选 AI 润色。
+- [Cue by Sophon](https://heycue.io/) — 跨平台（macOS / Windows）实时 AI 会议助手，支持本地语音转写、会议纪要与上下文问答（入选 Google DeepMind Gemmaverse，免费版每日 200 AI 额度）。
 
 ### [AI 研究所](https://www.aiyjs.com/)
 
