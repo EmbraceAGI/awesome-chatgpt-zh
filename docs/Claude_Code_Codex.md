@@ -72,6 +72,7 @@ Claude Code（Anthropic）与 Codex（OpenAI）是 2025–2026 年最主流的�
 | SuperClaude | [GitHub](https://github.com/SuperClaude-Org/SuperClaude_Framework) | 为 Claude Code 增加专用命令、认知角色与开发方法论的配置框架 |
 | Archon | [GitHub](https://github.com/coleam00/Archon) | 开源 AI 编码 harness 构建器，让 AI 编码过程确定、可重复 |
 | Claude Code Game Studios | [GitHub](https://github.com/Donchitos/Claude-Code-Game-Studios) | 把 Claude Code 变成游戏工作室：49 个 Agent、72 个工作流技能，模拟真实团队层级 |
+| i247 | [GitHub](https://github.com/maddevsio/i247) | 运行在 ADE（已支持 T3 Code，Orca 试点中）内的开源软件工厂（MIT）：开发者负责设定目标、处理阻塞、编写规则并改进流程；工厂将目标拆解为任务、分配 Agent 角色、执行本地检查与精确 SHA 的 CI 及独立评审后完成交付，并以 GitHub Issue 和 PR 作为自身工作台账 |
 
 ## 热门技能与增强（2026 下半年）
 
