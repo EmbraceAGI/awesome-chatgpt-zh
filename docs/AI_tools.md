@@ -108,3 +108,4 @@
 AI研究所：一个收录 AI 相关工具和AI资讯的中文网站
 
 ![ai_yjs](imgs/ai_yjs.jpg)
+- [中文 AI 工具清单（746 款，附国内可用性）](https://github.com/YouTuAI/awesome-ai-tools-cn) — 由 AI工具网（aigongjuwang.cn）维护的公开清单（CC BY 4.0）：746 款 AI 工具按 25 类整理，逐条标注国内网络可用性——国内可直连 320 / 开源可自部署 245 / 需自备网络条件 179（另 2 款待核实），附 `tools.json` 结构化数据集，更新于 2026-12-12。
