@@ -108,7 +108,7 @@
 |[AI21](https://docs.ai21.com/) |以色列公司 A21 Labs 开发了一个名为 Jurassic-1 Jumbo 的模型。该模型大小与 1750 亿参数的 GPT-3 类似。该公司还围绕 Jurassic-1 Jumbo 逐渐构建起一系列产品，包括一个名为 AI21 Studio 的“AI-as-a-service”平台。该平台允许客户创建虚拟助手、聊天机器人、内容审核工具等。|-|
 |[智谱AI开放平台](https://open.bigmodel.cn/) |中文大模型 API。 基于千亿基座模型 GLM-130B，注入代码预训练，通过有监督微调等技术实现人类意图对齐的中英双语大模型。|-|
 
-### API 资源
+## API 资源
 |名称|Stars|简介|备注|
 |---|---|---|---|
 |[gpt4free](https://github.com/xtekky/gpt4free) |![GitHub Repo stars](https://badgen.net/github/stars/xtekky/gpt4free)|decentralising the Ai Industry, just some language model api's...|免费的 ChatGPT API|
@@ -130,6 +130,7 @@
 |[New API](https://github.com/Calcium-Ion/new-api)|![GitHub Repo stars](https://badgen.net/github/stars/Calcium-Ion/new-api)|新一代大模型网关与 API 管理系统，支持 OpenAI、Claude、Gemini 等格式互转|
 |[OpenRouter](https://openrouter.ai/)|-|统一接口聚合数百个大模型，完全兼容 OpenAI 格式，自动故障转移与成本优选|
 |[Requesty](https://www.requesty.ai/)|-|托管的 OpenAI 兼容大模型网关，一个接口接入 30+ 家供应商的 600+ 模型，支持故障转移、负载均衡、缓存与费用统计；另提供 Anthropic Messages 接口与欧盟节点|
+|[GetAPI.PRO](https://getapi.pro)|-|欧盟主体运营的商业大模型聚合网关，统一接入 Claude、GPT、Gemini、DeepSeek 及 4K 视频模型；原生透传 Anthropic Prompt Caching、OpenAI Responses 与 Gemini REST，0% 平台充值手续费（支持支付宝/微信/Stripe），每笔请求支持 `GET /v1/generation` 账单回执验真|
 |[Anthropic Claude API](https://docs.anthropic.com/en/home)|-|Anthropic 官方 Claude 模型 API 与开发者文档|
 |[Google Gemini API](https://ai.google.dev/gemini-api/docs)|-|Google 官方 Gemini 模型 API 与开发者文档|
 |[DeepSeek API](https://api-docs.deepseek.com/)|-|DeepSeek 官方 API 平台，兼容 OpenAI（Chat Completions / Responses）与 Anthropic 格式，V4 系列 1M 上下文、峰谷计费与硬盘缓存；详见 [DeepSeek 生态指南](DeepSeek.md)|
