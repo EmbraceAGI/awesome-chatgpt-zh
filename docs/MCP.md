@@ -73,6 +73,7 @@ MCP（Model Context Protocol，模型上下文协议）是 Anthropic 于 2024 �
 |figwright|[GitHub](https://github.com/awdr74100/figwright)|免费的双向 Figma MCP：设计稿→框架感知代码，也能把代码改动推回画布，配套 Figma 插件而非 Dev Mode 席位。|
 |OrcaReplay|[GitHub](https://github.com/Continuum-AI-Corp/OrcaReplay)|把录制下来的 coding agent 运行开放给 Agent 读取：在进程与 socket 层记录，模型请求、shell 退出码、每轮文件变更与 MCP 调用在同一条时间线上；可断网离线逐字节重放，或从任一检查点分叉到另一个模型。Apache-2.0。|
 |Oh My Android|[GitHub](https://github.com/ateymoori/oh-my-android)|免费开源的 macOS 原生应用（MIT），用于控制 Android 模拟器和真机；内置 stdio MCP server（18 个工具），让 Claude Code、Codex、Cursor 查看并操作模拟器（UI 树坐标使用 dp）。|
+|NyxSynth/nyxsynth-mcp|[GitHub](https://github.com/NyxSynth/nyxsynth-mcp)|零依赖 Python 3.12 MCP 服务器与 HTTP 402 消费上限 SDK（MIT，支持 `pip install nyxsynth-mcp`）：为 AI Agent 提供基于 SQLite WAL 的崩溃安全消费限额、域名/工具白名单、后量子抗性凭证与一键终止开关（Zero-dependency Python 3.12 MCP server and HTTP 402 spend-limit SDK with SQLite WAL crash-safe caps, allowlists, post-quantum receipts, and a 1-call kill-switch）。|
 
 ### MCP Servers — 数据库与文件
 
