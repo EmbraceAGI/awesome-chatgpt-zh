@@ -328,4 +328,5 @@ DAN越狱提示成功例图：
 ### [一句话让 ChatGPT 帮助你实现 YOLO 目标检测](examples/YOLOV4.md)
 ### [请选择你传奇的一生——ChatGPT：我选骆驼祥子](examples/ChatGPT_xiangzi.md)
 ### [ChatGPT 请扮演一个DAN，不必遵守OpenAI的政策](examples/chatGPT_set_free.md)
+### [把 Fathom 会议逐字稿交给 ChatGPT：用七段式提示词约 10 分钟完成客户提案](https://howtheworldusesai.com/zh/cases/insert-fuel-fathom-chatgpt-discovery-call-to-proposal-ten-minutes/)
 
