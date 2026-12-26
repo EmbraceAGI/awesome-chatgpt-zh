@@ -201,6 +201,7 @@ pnpm install && pnpm run build && pnpm dsh web
 | awesome-deepseek-harness | [0xsline](https://github.com/0xsline/awesome-deepseek-harness) ・[Dominic789654](https://github.com/Dominic789654/awesome-deepseek-harness) | 社区整理的 DSH 插件、技能、MCP 服务器、patch / profile 层与 UI 列表 |
 | dsh-find-plugins | [GitHub](https://github.com/Nagi-ovo/dsh-find-plugins) | 让 dsh 自己搜索、安装并验证 GitHub 插件的技能 |
 | deepseek-harness-plugin-mcp | [GitHub](https://github.com/bobleer/deepseek-harness-plugin-mcp) | 把 dsh 插件目录暴露为 MCP 服务器 |
+| DSH Explore | [GitHub](https://github.com/beacon-ai-labs/dsh-explore) ・[在线试玩](https://dshapp.ai/?lang=zh) | 社区插件，可在对话中搜索互动作品、在侧栏试玩。支持改编的作品可生成保留作者和原作链接的提示词草稿 |
 | GitHub Discussions | [链接](https://github.com/deepseek-ai/deepseek-harness/discussions) | 官方反馈与问题讨论区 |
 | DeepSeek Harness Discord | [Discord](https://discord.gg/Ycq5dCaS4) | 官方社区 |
 
