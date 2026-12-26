@@ -82,6 +82,8 @@
 | QuestionPunk | [链接](https://www.questionpunk.com/) | 问卷与 AI 访谈工具：可以做普通问卷，也可以让 AI 用语音或文字访谈受访者，并根据回答追问；结果可看报告和交叉表。提供远程 MCP 服务器，连上后可在 ChatGPT 或 Claude 里起草问卷、发布，授权后查看结果 |
 | Off Grid AI Desktop | [链接](https://getoffgridai.co) ・[GitHub](https://github.com/off-grid-ai/OGAD) | macOS / Windows / Linux 桌面应用：在本机运行的私有 AI 助手，支持本地模型对话、图片和视频生成、文件搜索、MCP 工具和 Whisper 语音转文字，并提供兼容 OpenAI 的本地 API；不走云端，无需账号。核心开源（AGPL-3.0），另有一次性买断的 Pro 版 |
 
+| 数卡星球 Shuka Planet | [链接](https://shukaplanet.com/) | AI 订阅比价工具：每日对比 ChatGPT Plus、Claude、Gemini、Grok 等订阅价格与中位行情，附账号要求、质保范围、支付失败排障及 API 价格/成本计算器，免费查价 |
+
 ### ChatGPT 学习英语
 
 直接使用 [speechgpt](https://speechgpt.app/) 或者使用下面 Chrome 插件
