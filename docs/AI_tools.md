@@ -86,6 +86,7 @@
 - [AdVariq](https://advariq.com) — 专为出海独立创作者与营销团队打造的 AI 广告图与宣传物料生成平台，支持复刻爆款广告结构与局部智能微调。
 - [构图AI](https://draw.lzkz.top/) — 基于 Excalidraw 的 AI 手绘风格技术图表工具，一句话生成架构图、时序图、流程图、思维导图、ER 图等 12 种可编辑矢量技术图，支持框选局部精修与 PNG/SVG/`.excalidraw` 导出（另提供 [MIT 开源版](https://github.com/co-pine/ai-excalidraw)）。
 - [Tweenery](https://tweenery.com) — AI 社媒内容智能体：输入一个想法或粘贴喜欢的 Instagram/TikTok 帖子链接，自动写好钩子与每页文案并设计成可直接发布的轮播图/图文 slideshow，提供免费额度。
+- [OmniDoc（至译）](https://omnidoc.top/) — 面向科研、办公与 AI 开发者的跨格式文档翻译与解析工作台：支持 PDF、Word、PPT、Excel、EPUB、LaTeX 等 200+ 语种版式保留翻译（保留表格、公式与双栏排版）、双语对照阅读、扫描件 OCR 与 Markdown/JSON 结构化提取；配套基于纯 Rust PDF 引擎的免费离线桌面编辑器、Python/Rust SDK 及 44 工具 MCP 服务（文档与 MCP 接入见 [docs.omnidoc.top](https://docs.omnidoc.top/en/)，开源仓库见 [GitHub](https://github.com/omnidocai/omnidoc)）。
 
 ### AI 语音/音乐/数字人
 
