@@ -52,6 +52,7 @@
 - [海螺 Hailuo](https://hailuoai.com/video) — MiniMax 出品的国产视频生成工具，画面流畅、效果稳定。
 - [VideoCreate](https://videocreate.org/) — 上传参考视频，逐镜头拆解并生成适配 Seedance、Kling、Wan 的提示词，也可在站内按次生成视频；分析有免费额度，无订阅。
 - [pitchboom.io](https://pitchboom.io) — AI 动态设计（motion design）视频广告工作室：粘贴产品网址或两行简介，生成脚本和可编辑、确认后再渲染的分镜，配上旁白（34 种语言）与配乐，输出 16:9、9:16、1:1、4:5、3:4 的 1080p MP4（各画幅重新排版而非裁切）；注册赠送免费积分（无需绑卡），付费订阅 €30/月起（不含税）。
+- [造物 ZaoWu](https://github.com/wqe1212/zaowu) — 开源、本地优先的桌面 AI 创作工作台（Apache-2.0，零订阅抽成），把多角色视频制作流程写成明文可读可改的白盒工作流（`.sop.json`），支持镜头级增量重算（改一镜不重跑整片）、确定性代码级动态出片与 3D 机位沙盘预演，内置 60fps 实时交互设计工作台（局部点选微调与多格式导出），支持自由混搭 BYOK、本地 Ollama 与原生 MCP Server，提供 Windows 免安装便携版、macOS 与 Linux 安装包。
 
 ### AI 编程/IDE
 
