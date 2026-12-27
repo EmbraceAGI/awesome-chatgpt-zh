@@ -41,6 +41,7 @@ Claude Code（Anthropic）与 Codex（OpenAI）是 2025–2026 年最主流的�
 | ccusage | [GitHub](https://github.com/ccusage/ccusage) | `npx ccusage` 读取本地日志，按日 / 月 / 会话统计 Claude Code、Codex 的 token 用量与费用，订阅党必备 |
 | ccstatusline | [GitHub](https://github.com/sirmalloc/ccstatusline) | 高度可定制的 Claude Code 状态栏，支持 powerline 与主题，实时显示模型、上下文、费用等 |
 | CCometixLine | [GitHub](https://github.com/Haleclipse/CCometixLine) | Rust 编写的 Claude Code 状态栏工具，轻量快速 |
+| Codex 中文免费工具站 | [GitHub](https://github.com/betterzhu6-glitch/codex-cli-setup-and-billing-guide-zh) ・[在线工具](https://betterzhu6-glitch.github.io/codex-cli-setup-and-billing-guide-zh/) | MIT 开源 8 页纯前端 Codex 工具站与零密钥自检脚本：浏览器纯本地解析 `~/.codex/sessions` 查 5h/周重置倒计时、Tibo（`@thsottiaux`）官方重置与储备重置卡规则追踪、Plus/Pro/API 费用估算及 `insufficient_quota` 环境变量冲突排查 |
 
 ## 多会话 / GUI / 移动端
 
