@@ -73,6 +73,7 @@
 - [Grammarly](https://www.grammarly.com) — 跨平台英文写作助手，专注语法纠错与表达润色。
 - [copy.ai](https://www.copy.ai) — 擅长批量生成营销文案、邮件与广告变体的 AI 写作工具。
 - [秘塔写作猫](https://xiezuocat.com) — 国产中文写作助手，主打纠错、改写与全文润色。
+- [松果看板](https://songguo.lzkz.top/) — 面向自媒体创作者的多平台数据看板与一稿多发工作台：汇总公众号、小红书、B站、抖音、视频号数据并按篇均自动标爆款、AI 一键生成周期复盘，支持 Markdown 静默分发至知乎、掘金、CSDN 等 15+ 平台草稿箱，附带免费免登录[公众号 Markdown 排版工具](https://songguo.lzkz.top/tools/wechat-formatter)及开源 CLI / MCP Server（[MIT 开源](https://github.com/co-pine/songguo)）。
 
 ### AI PPT/设计
 
