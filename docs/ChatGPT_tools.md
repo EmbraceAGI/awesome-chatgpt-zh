@@ -419,3 +419,5 @@ Chat-GPT 超级挂件，以侧边窗口的形式提供服务，可以在阅读�
 [ChatGPT 用法和 APP](https://gpt3demo.com/)
 ![gpt3_demo](imgs/gpt3_demo.jpg)
 [一个十分全面的 AI 工具合集文档](https://bytedance.feishu.cn/base/AIMAbnJxQaNgSGsBAtwcdAkLnvf)
+
+- [ChatGPT to PDF](https://neocortexai.in/chatgpt-to-pdf) - 本地隐私优先的 Chrome 扩展，一键将 ChatGPT 对话、代码块与数学公式导出为整洁的 PDF 或 Markdown。
