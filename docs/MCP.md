@@ -120,6 +120,7 @@ MCP（Model Context Protocol，模型上下文协议）是 Anthropic 于 2024 �
 |MemPalace|[GitHub](https://github.com/MemPalace/mempalace)|开源、免费的 AI 记忆系统（Python，MIT），自称在公开基准上表现领先，基于 ChromaDB 提供向量化长期记忆，并通过 MCP 接入 Claude、Codex 等 Agent 客户端。社区开发活跃，已合并上千 PR。|
 |LLMSlim|[GitHub](https://github.com/Thanatos9404/llmslim)|面向 Agent 的长期记忆 MCP 服务器（Python，MIT），读写不调用 LLM：消息按原文存入本地 SQLite 或自有 Postgres，按问题在 token 预算内召回相关消息；提供 remember、recall、list_memories、forget、fit_context 五个工具。|
 |ClickHouse Loom|[GitHub](https://github.com/ClickHouse/loom)|ClickHouse 开源的自托管 MCP 服务器（Apache-2.0）：为 Claude Code、Codex、Cursor 等 Agent 提供跨会话共享的长期记忆（版本历史、冲突标记、审计与擦除）、带引用的文档检索和代码仓库索引，数据存储在 ClickHouse 中，可选用 Postgres 存储当前记忆状态。|
+|Mirabase|[GitHub](https://github.com/mirabase/mirabase)|开源的 Agent 上下文系统（TypeScript，Apache-2.0）：Claude Code、Codex、Cursor 等 Agent 通过 MCP 读写带版本历史的文件、搜索知识库、召回标注来源版本的长期记忆，并按任务获取一份带引用、不超出 token 预算的上下文包；每个 Agent 有各自的密钥和权限。可用 Docker 自托管，也可连接托管端点 `https://api.mirabase.io/mcp`（OAuth 登录或 API 密钥）。|
 
 ### MCP × DeepSeek
 
