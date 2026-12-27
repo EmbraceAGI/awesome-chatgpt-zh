@@ -20,6 +20,7 @@
 | GPT-Load | [GitHub](https://github.com/tbphp/gpt-load) | 自托管 AI 网关：多渠道多凭据（API Key 与订阅账号）统一接入，调度容错、请求日志与用量统计 |
 | Portkey Gateway | [GitHub](https://github.com/Portkey-AI/gateway) | 高性能 AI 网关，路由到 1600+ 模型，内置 50+ 护栏规则 |
 | Higress | [GitHub](https://github.com/higress-group/higress) | 阿里开源的 AI 原生 API 网关，支持 LLM 代理、Token 限流、MCP 托管 |
+| **Kaeso** | [GitHub](https://github.com/logicplanes/kaeso) | 自托管 Rust AI 网关，MIT 许可。应用可继续使用 OpenAI、Anthropic 或 Gemini SDK，按组织、项目、成员或密钥设置预算，并保留请求日志 |
 | uni-api | [GitHub](https://github.com/yym68686/uni-api) | 轻量的 LLM API 统一管理，一个配置文件聚合多个后端并负载均衡 |
 | freellmapi | [GitHub](https://github.com/tashfeenahmed/freellmapi) | 把 34 家免费 LLM 供应商、600+ 免费模型端点聚合到一个 `/v1` 接口，智能路由（适合个人尝鲜） |
 
