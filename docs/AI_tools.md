@@ -23,6 +23,8 @@
 - [LLocalSearch](https://github.com/nilsherzig/LLocalSearch) — 完全本地运行的开源 AI 搜索聚合器，用 LLM 智能体链回答问题并展示推理进度，无需 OpenAI/Google API key。
 
 - [AiMovieFinder](https://www.aimoviefinder.com) — 免费、无需注册的 AI 找电影工具，可根据截图、场景、台词、剧情、演员、歌曲、海报或视频片段识别电影。
+- [AIBuy](https://aibuy.top) — 免费免登录的 AI 订阅与账号实时比价、跑付通道监测与防骗避坑黑名单查询平台（聚合 ChatGPT / Claude / Gemini / Grok 等 70+ 规格 4,800+ 条实时报价与 480+ 款实用 AI 工具导航，另提供每日自动同步的 [开源行情与黑名单仓库](https://github.com/LaoSun0720/AI-Price-And-Blacklist-CN)）。
+
 ### AI 绘画/图像
 
 > 更完整的生图模型、开源工具与提示词合集见 [AI 生图指南](Image_Generation.md)。
