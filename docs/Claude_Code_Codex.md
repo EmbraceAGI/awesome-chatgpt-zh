@@ -95,4 +95,5 @@ Claude Code（Anthropic）与 Codex（OpenAI）是 2025–2026 年最主流的�
 | Claude Code Best Practices | [链接](https://www.anthropic.com/engineering/claude-code-best-practices) | Anthropic 官方最佳实践 |
 | awesome-claude-code | [GitHub](https://github.com/hesreallyhim/awesome-claude-code) | 高人气 Claude Code 资源合集 |
 | Codex 橙皮书 | [GitHub](https://github.com/bozhouDev/codex-orange-book) | 非官方 Codex 中文使用指南 |
+| Codex 接入外部模型 | [链接](https://www.codex-docs.com/docs/third-party-models) | 非官方中文教程，按接口类型说明何时可直接配置模型提供商，何时需要用 CC Switch 转换协议 |
 | ai-guide | [GitHub](https://github.com/liyupi/ai-guide) | 鱼皮的中文 Vibe Coding 零基础教程，涵盖 Claude Code / Codex / Cursor |
