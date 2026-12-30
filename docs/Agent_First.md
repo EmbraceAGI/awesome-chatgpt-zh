@@ -30,6 +30,7 @@
 | **Agents First** | [agentsfirst.dev](https://agentsfirst.dev/) ・[GitHub](https://github.com/capitalthought/agentsfirst) | Capital Factory 创始人 Joshua Baer 发起的"Agent 优先"设计框架与宣言。提出**九大原则**（Interface First、Contract First、Prep Gates、Typed State、Visible Outputs、Multi-Model Verification、Perspective Dispatch、Autonomous Recovery、Inspectable State）、**成熟度 0–4 级**、工具设计规范与可量化指标，并配套 MCP 评分服务与脚手架。引用 Vercel 数据：58.9% 的 token 已流经工具调用请求。 |
 | AX 六层栈（如何把产品做成 Agent-Friendly） | [X 长文 @chg80333](https://x.com/chg80333/status/2062532427734810756) | 中文实操长文，把 AX 拆成**六层 checklist**：Surface（接入形态 CLI>MCP>SDK>API）、Auth（OAuth2.1+PKCE/短命 token）、Capability（按用户目标封装工具+渐进披露）、Behavior（幂等/结构化错误/读写分离）、Safety（L0–L3 风险分级+确认 token+undo）、Transparency（暴露 reasoning/可观测）。核心：用一份 capability 真源代码生成多种 surface。 |
 | Agent Readiness Score / a14y.dev | [a14y.dev](https://a14y.dev/) | 检测网页对 agent 的可读性/可用性的评分工具（如 38 项检查） |
+| **PulseAgent AX Audit** | [pulseagent.io/audit](https://pulseagent.io/audit) ・[MCP Server](https://github.com/iPythoning/pulseagent-mcp-server) | 免费 10 秒网站智能体体验（AX）与 AI 搜索可见度（GEO）体检工具，实时评估网站在 ChatGPT / Perplexity / AI Agent 下的发现、信任与转化就绪度，并配套开源 MCP Server |
 
 ## 代表文章与观点
 
