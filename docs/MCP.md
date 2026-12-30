@@ -93,6 +93,7 @@ MCP（Model Context Protocol，模型上下文协议）是 Anthropic 于 2024 �
 |Serply MCP|[链接](https://serply.io/mcp)|Serply 托管的搜索与抓取 MCP，14 个工具覆盖 Google、Bing、Amazon、Reddit 与网页抓取；多数返回 Markdown，地图返回结构化数据；端点 api.serply.io/mcp，以 X-Api-Key 鉴权，提供免费额度且无需信用卡。|
 |Global law|[GitHub](https://github.com/lexifina/global-law)|Lexifina 托管的只读法律 MCP，以带日期的历史提供 200 多个国家的立法：可读取任一条款在任意日期的文本、查看由哪部法律在何时修改、对比不同日期、检索一国法律并核对法律引注，每个回答都链接官方发布机构的原文；端点 global-law.lexifina.com/mcp（Streamable HTTP），18 个只读工具，无需账号、API Key 或鉴权。|
 |SearchApi MCP|[链接](https://www.searchapi.io/integrations/mcp)|SearchApi 托管的搜索 MCP，覆盖 Google（网页、地图、购物、航班、酒店、新闻、学术、图片、招聘、趋势）、Bing、YouTube、Amazon 等 100+ 搜索引擎，统一返回结构化 JSON；端点 www.searchapi.io/mcp（Streamable HTTP），支持 OAuth 或 X-MCP-Token 鉴权。|
+|Verpeak MCP（官方）|[链接](https://verpeak.com/mcp-use-cases)|Verpeak 官方托管的 AI 搜索可见度与 GEO（生成式引擎优化）远程 MCP 服务器（`https://verpeak.com/api/mcp`，Bearer Token 鉴权）：跨 10 个 AI 引擎（ChatGPT、Perplexity、Google AI Overviews、Claude、Gemini 等）查询 30 天可见度指标、核查 AI 回答中的事实与定价声明、生成修复包并支持 42 个 AI 爬虫抓取审计。闭源商业服务，另有免费免登录工具，接入文档见 [SKILL.md](https://verpeak.com/SKILL.md)。|
 
 ### MCP Servers — 云平台与第三方官方服务
 
