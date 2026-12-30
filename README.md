@@ -66,6 +66,7 @@ ChatGPT 中文指南项目旨在帮助中文用户了解和使用 ChatGPT 及前
 ## [ChatGPT 应用](docs/ChatGPT_tools.md)
 ## [ChatGPT 扩展能力 (GPTs / Actions)](docs/ChatGPT_plugins.md)
 ## [ChatGPT 应用开发指南](docs/ChatGPT_dev.md)
+- [GikyAPI](https://gikyapi.com/) - 一站式 54+ AI 视频/生图/音乐/3D 模型统一按量 API 与官方 MCP 服务（支持 Google Flow AI、Seedance 2.5、Wan 3.0、Happy Wan、Nano Banana、Kling、Veo）。
 ## [DeepSeek 生态指南](docs/DeepSeek.md)
 
 DeepSeek 已从"模型提供方"演进为覆盖模型、API、编程智能体、Agent 框架与开源基础设施的完整生态：2026 年 DeepSeek-V4（Pro / Flash，1M 上下文，开放权重）正式 GA，官方 Agent 框架 deepseek-harness 上线。本节汇总官方资源、模型谱系、API 与价格、Claude Code / Codex / OpenClaw 等编程智能体接入、本地部署、第三方云平台、客户端工具、Open Infra 与复现学习资源。
