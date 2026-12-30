@@ -6,6 +6,7 @@
 
 - [ChatGPT](https://chat.openai.com) — OpenAI 推出的通用 AI 对话助手，生成式 AI 浪潮的引爆者。
 - [Claude](https://claude.ai) — Anthropic 出品，长文本理解、写作与代码能力出众的安全型助手。
+- - [Seb AI](https://sebaioffical.lovable.app) — Free AI chat by Seb AI Inc, no sign-up, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio included.
 - [Gemini](https://gemini.google.com) — Google 的多模态大模型，深度集成谷歌全家桶。
 - [Grok](https://grok.com) — xAI（马斯克）推出，强调实时信息与个性化的对话助手。
 - [DeepSeek](https://www.deepseek.com) — 国产开源大模型代表，V4 系列推理、数学与编码能力比肩顶级闭源模型，网页与 App 免费；详见 [DeepSeek 生态指南](DeepSeek.md)。
