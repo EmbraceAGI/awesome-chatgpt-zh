@@ -95,6 +95,7 @@
 - [剪映](https://www.capcut.cn) — 字节出品的国产视频剪辑工具，内置 AI 配音、字幕与特效。
 - [HeyGen](https://www.heygen.com) — 选择数字人、输入脚本即可生成 AI 口播视频。
 - [Synthesia](https://www.synthesia.io) — 企业级 AI 数字人视频平台。
+- [SpokesX](https://www.spokesx.com) — 面向营销与增长团队的 AI 数字人口播与提示词短视频工作台，支持多品牌工作空间、可复用 AIGC 演员、生成前积分报价与 1080p MP4 导出；付费订阅 $49/月起（年付折合 $35/月），另提供 8 款免登录浏览器本地规划工具（[SpokesX Free Tools](https://www.spokesx.com/tools)）。
 
 ### AI 会议/效率
 
