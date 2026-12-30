@@ -95,6 +95,7 @@
 - [剪映](https://www.capcut.cn) — 字节出品的国产视频剪辑工具，内置 AI 配音、字幕与特效。
 - [HeyGen](https://www.heygen.com) — 选择数字人、输入脚本即可生成 AI 口播视频。
 - [Synthesia](https://www.synthesia.io) — 企业级 AI 数字人视频平台。
+- [PTALK（奥远云创）](https://www.ptalkai.com/) — 专注 AI 语音智能硬件软硬一体方案与「对话千年」K2 文化陪伴硬件，覆盖 AI 玩具、景区与博物馆 AI 导览讲解、AI 康养陪伴及企业 AI 礼品定制。
 
 ### AI 会议/效率
 
