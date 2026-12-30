@@ -45,6 +45,7 @@
 | YYLO | [GitHub](https://github.com/yylo-dev/yylo) | 开源命令行编码 Agent 编排器（MIT）：编排可重复工作流与带回执的仓库变更，提供类型化任务、验证、合并与发布就绪边界；每个任务在独立分支/worktree 中由子 Agent（如 Pi 与 Codex）执行实现，合并队列按风险分级审查 |
 | TeamoRouter | [官网](https://teamorouter.com/docs/api-integration) ・[中文站](https://teamorouter.cn) | 模型接入方案（托管服务，非开源项目）：GPT-6 Astra / Claude / Gemini 多模型兼容网关，支持 Alipay / WeChat 充值，提供 Codex 与 Claude Code 的配置教程（Astra 模型 ID `gpt-6-astra`） |
 | Bello | [GitHub](https://github.com/Makson179/Bello) | 开源命令行编码 harness（MIT，Python）：由编码 Agent 执行任务，可另配各自独立选择模型的运行监督、完成评审与对抗角色，并可选在本地 CPU 上精简工具输出 |
+| llx（Localix CLI） | [GitHub](https://github.com/localixai/localix-cli) ・[中文说明](https://github.com/localixai/localix-cli/blob/main/README.zh-CN.md) | 开源终端编码 Agent（Rust，MIT）：单个 3.8 MB 二进制文件，没有后台守护进程；命令默认在操作系统沙箱中运行，可用于终端、支持 ACP 的编辑器和 CI 代码评审，支持 DeepSeek 官方 API、OpenRouter、ChatGPT 登录与本地模型 |
 
 ## Claude Code 源码衍生与架构重写
 
