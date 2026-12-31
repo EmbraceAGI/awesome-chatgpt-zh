@@ -102,6 +102,7 @@
 - [Napkin AI](https://www.napkin.ai) — 把文字一键转为信息图与可视化图表的 AI 工具。
 - [Otter.ai](https://otter.ai) — 实时会议转录与摘要 AI，自动生成纪要、洞察与行动项。
 - [Plainsay](https://plainsay.app) — MIT 开源的 Apple Silicon 原生 macOS 菜单栏语音听写工具，支持本地 WhisperKit 与 NVIDIA Parakeet TDT v3 离线识别及可选 AI 润色。
+- [智省雷达](https://aivipradar.com/) — 免费 AI 订阅与 API 成本比价工具，聚合全球官方低价区汇率折算、年度会员账单体检器、LLM API 中转倍率拆解与纯浏览器本地 0 上传 `/v1/models` 延迟自测。
 
 ### [AI 研究所](https://www.aiyjs.com/)
 
