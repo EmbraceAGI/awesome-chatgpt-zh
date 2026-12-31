@@ -109,6 +109,7 @@ MCP（Model Context Protocol，模型上下文协议）是 Anthropic 于 2024 �
 |BulkPublish MCP（官方）|[GitHub](https://github.com/bulkpublish/bulkpublish-ai-toolkit)|BulkPublish 官方托管的远程 MCP 服务器（`https://mcp.bulkpublish.com/mcp`，通过 OAuth 登录 BulkPublish 账号）：在 Claude Code、Cursor、Codex 等 MCP 客户端中起草、排期并发布 15 个社交平台的帖子，管理媒体与频道并读取互动数据；仓库（MIT）附带 Agent Skills 与各客户端插件配置。托管服务需 BulkPublish 账号。|
 |Frank AI Researcher MCP|[链接](https://www.hifrank.ai/mcp)|托管的远程 MCP 服务器（`https://api.hifrank.ai/mcp`，Streamable HTTP，需 OAuth 登录 Frank 账号），用于由 AI 主持、与你自己的客户进行的语音访谈，支持 50+ 种语言：在对话中起草访谈研究，并阅读访谈转写与主题归纳；也已作为 ChatGPT 应用提供。闭源商业服务，免费版每月含 60 分钟语音。|
 |Mint MCP（官方）|[链接](https://docs.mint.gg/integrations/mcp)|Mint 官方托管的远程 MCP 服务器（`https://mcp.mint.gg/mcp`，Streamable HTTP）：根据文本或参考图生成、审阅和修改 3D 模型并获取 GLB 文件；需登录 Mint 账号，生成会消耗 Credits。|
+|Everygen MCP（官方）|[链接](https://everygen.ai/ai-video-mcp)|Everygen 官方托管的远程 MCP 服务器（`https://everygen.ai/api/mcp`，OAuth 登录 Everygen 账号，需付费套餐）：在 Claude 或 ChatGPT 对话中生成 AI 视频和图片。|
 |CorpusIQ|[链接](https://www.corpusiq.io/)|托管的远程 MCP 服务器，连接 Stripe、GA4、Shopify、QuickBooks、HubSpot 等 40+ 经营数据源，在 Claude、ChatGPT、Cursor 中用自然语言查询收入、订单、客户等数据；闭源商业服务，文档见 [GitHub](https://github.com/CorpusIQ/corpusiq-docs)。|
 
 ### MCP Servers — 知识与记忆
