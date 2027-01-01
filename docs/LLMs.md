@@ -61,6 +61,7 @@
 | Artificial Analysis | [artificialanalysis.ai](https://artificialanalysis.ai/) | 第三方独立评测，汇总智能指数、速度、价格等维度，便于按性价比选型。 |
 | 中文大模型能力评测榜单 | [chinese-llm-benchmark](https://github.com/jeinlee1991/chinese-llm-benchmark) | 持续更新的中文大模型能力评测，覆盖国内外主流闭源与开源模型，含客观题与主观题多维度打分，适合中文场景选型参考。 |
 | Models.dev | [models.dev](https://models.dev/) / [GitHub](https://github.com/sst/models.dev) | SST 团队开源的 AI 模型数据库，收录各家模型的上下文窗口、输出上限、价格、能力（推理/工具调用/结构化输出）与开闭源信息；提供免费 JSON API（`models.dev/api.json`），是 opencode 等开源项目的模型数据源，数据以 TOML 文件社区共建。 |
+| Awesome AI Papers | [awesome.papernotes.org](https://awesome.papernotes.org/) / [GitHub](https://github.com/zhaoyang97/awesome-papers) | 131 篇改变 AI 历史的经典论文中英双语深度解读（覆盖 1958–2026 五个时代，含 Transformer、GPT、DeepSeek-R1/V4、Llama 等），每篇包含历史背景、方法详解、失败案例、思想史脉络与当代视角。 |
 
 ### 早期经典开源 LLM（历史存档）
 
