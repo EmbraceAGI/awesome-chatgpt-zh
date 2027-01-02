@@ -88,6 +88,7 @@ Kode 的早期来源说明见作者的[项目介绍](https://github.com/shareAI-
 | Augment Code | [链接](https://www.augmentcode.com) | 面向大型代码库的 AI 编码平台，核心是 Context Engine，提供 Auggie CLI |
 | 通义灵码 | [链接](https://lingma.aliyun.com) | 阿里云基于通义大模型的智能编码助手，实时续写、生成代码与单测 |
 | CodeGeeX | [GitHub](https://github.com/THUDM/CodeGeeX) | 清华 THUDM 开源的多语言代码生成模型与编程助手 |
+| CodeNomad | [GitHub](https://github.com/NeuralNomadsAI/CodeNomad) ・[官网](https://codenomad.neuralnomadsai.org/) | 面向 OpenCode 的开源（MIT）原生 Rust 桌面（Windows / macOS / Linux）、Web 与移动端（Android / iOS）工作区，支持多项目并行会话、Git Worktree 隔离、定时 Missions 与端到端加密远程访问 |
 
 ## 通用自主 Agent / 个人 AI 助理
 
