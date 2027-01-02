@@ -102,6 +102,7 @@
 - [Napkin AI](https://www.napkin.ai) — 把文字一键转为信息图与可视化图表的 AI 工具。
 - [Otter.ai](https://otter.ai) — 实时会议转录与摘要 AI，自动生成纪要、洞察与行动项。
 - [Plainsay](https://plainsay.app) — MIT 开源的 Apple Silicon 原生 macOS 菜单栏语音听写工具，支持本地 WhisperKit 与 NVIDIA Parakeet TDT v3 离线识别及可选 AI 润色。
+- [快面AI（AI快面）](https://kuaimianai.com/) — 面向校招与社招求职者的全流程 AI 面试助手与笔试练习平台，支持 AI 简历诊断优化、高拟真模拟面试与逐轮追问、视频面试实时语音识别与思路提示、以及高频技术题库与考后复盘（海外英文版：[FastRound](https://fastround.app/)）。
 
 ### [AI 研究所](https://www.aiyjs.com/)
 
