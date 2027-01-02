@@ -61,6 +61,7 @@
 | Artificial Analysis | [artificialanalysis.ai](https://artificialanalysis.ai/) | 第三方独立评测，汇总智能指数、速度、价格等维度，便于按性价比选型。 |
 | 中文大模型能力评测榜单 | [chinese-llm-benchmark](https://github.com/jeinlee1991/chinese-llm-benchmark) | 持续更新的中文大模型能力评测，覆盖国内外主流闭源与开源模型，含客观题与主观题多维度打分，适合中文场景选型参考。 |
 | Models.dev | [models.dev](https://models.dev/) / [GitHub](https://github.com/sst/models.dev) | SST 团队开源的 AI 模型数据库，收录各家模型的上下文窗口、输出上限、价格、能力（推理/工具调用/结构化输出）与开闭源信息；提供免费 JSON API（`models.dev/api.json`），是 opencode 等开源项目的模型数据源，数据以 TOML 文件社区共建。 |
+| AIme 榜单 | [aimmme.com/rankings](https://aimmme.com/rankings) / [GitHub](https://github.com/xxjrq/ai-rankings) | 持续更新的中文 AI 评测与热榜聚合站点，涵盖全球综合与国产大模型、视频/图像模型、编程 Agent、Agent Skills 安装榜及 GitHub 本周热门开源等 22 个核验榜单，同步提供免费大模型 API 额度追踪与 GitHub Pages / Markdown 镜像。 |
 
 ### 早期经典开源 LLM（历史存档）
 
