@@ -43,7 +43,7 @@
 
 ### AI 视频生成
 
-- [Sora](https://openai.com/sora) — OpenAI 的文生视频模型，物理一致性与画面真实感行业瞩目。
+- [Sora](https://openai.com/index/sora/) — OpenAI 的文生视频模型（已停服：网页与 App 于 2026 年 4 月 26 日停止，API 于 2026 年 9 月 24 日停止，见 [OpenAI 说明](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)）。
 - [Runway](https://runwayml.com) — 面向创作者的 AI 视频平台，强在镜头控制与编辑工作流。
 - [Pika](https://pika.art) — 主打性价比的 AI 视频生成工具，上手简单、风格化效果好。
 - [Luma Dream Machine](https://lumalabs.ai/dream-machine) — Luma 出品，画面电影感强、镜头运动自然。
@@ -52,6 +52,7 @@
 - [海螺 Hailuo](https://hailuoai.com/video) — MiniMax 出品的国产视频生成工具，画面流畅、效果稳定。
 - [VideoCreate](https://videocreate.org/) — 上传参考视频，逐镜头拆解并生成适配 Seedance、Kling、Wan 的提示词，也可在站内按次生成视频；分析有免费额度，无订阅。
 - [pitchboom.io](https://pitchboom.io) — AI 动态设计（motion design）视频广告工作室：粘贴产品网址或两行简介，生成脚本和可编辑、确认后再渲染的分镜，配上旁白（34 种语言）与配乐，输出 16:9、9:16、1:1、4:5、3:4 的 1080p MP4（各画幅重新排版而非裁切）；注册赠送免费积分（无需绑卡），付费订阅 €30/月起（不含税）。
+- [ActLike](https://actlikeai.video/) — 上传一张本人照片，把自己换进热门短视频或自己上传的片段中，保留原片的动作、镜头与声音；一次性积分包 $3.49 起（15 积分），无订阅。
 
 ### AI 编程/IDE
 
