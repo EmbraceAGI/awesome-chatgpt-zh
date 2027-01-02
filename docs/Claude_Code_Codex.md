@@ -96,3 +96,4 @@ Claude Code（Anthropic）与 Codex（OpenAI）是 2025–2026 年最主流的�
 | awesome-claude-code | [GitHub](https://github.com/hesreallyhim/awesome-claude-code) | 高人气 Claude Code 资源合集 |
 | Codex 橙皮书 | [GitHub](https://github.com/bozhouDev/codex-orange-book) | 非官方 Codex 中文使用指南 |
 | ai-guide | [GitHub](https://github.com/liyupi/ai-guide) | 鱼皮的中文 Vibe Coding 零基础教程，涵盖 Claude Code / Codex / Cursor |
+| ChatGPT Plus/Pro & Codex 订阅与避坑指南 | [GitHub](https://github.com/TankCJZ/chatgpt-plus-pro-codex-guide) | ChatGPT Go/Plus/Pro (5x/20x/50x) 档位对比、Codex 限额实测与常见订阅故障排查指南 |
