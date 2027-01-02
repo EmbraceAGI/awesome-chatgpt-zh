@@ -110,6 +110,7 @@ MCP（Model Context Protocol，模型上下文协议）是 Anthropic 于 2024 �
 |Frank AI Researcher MCP|[链接](https://www.hifrank.ai/mcp)|托管的远程 MCP 服务器（`https://api.hifrank.ai/mcp`，Streamable HTTP，需 OAuth 登录 Frank 账号），用于由 AI 主持、与你自己的客户进行的语音访谈，支持 50+ 种语言：在对话中起草访谈研究，并阅读访谈转写与主题归纳；也已作为 ChatGPT 应用提供。闭源商业服务，免费版每月含 60 分钟语音。|
 |Mint MCP（官方）|[链接](https://docs.mint.gg/integrations/mcp)|Mint 官方托管的远程 MCP 服务器（`https://mcp.mint.gg/mcp`，Streamable HTTP）：根据文本或参考图生成、审阅和修改 3D 模型并获取 GLB 文件；需登录 Mint 账号，生成会消耗 Credits。|
 |CorpusIQ|[链接](https://www.corpusiq.io/)|托管的远程 MCP 服务器，连接 Stripe、GA4、Shopify、QuickBooks、HubSpot 等 40+ 经营数据源，在 Claude、ChatGPT、Cursor 中用自然语言查询收入、订单、客户等数据；闭源商业服务，文档见 [GitHub](https://github.com/CorpusIQ/corpusiq-docs)。|
+|MCPEmails（官方）|[GitHub](https://github.com/Albretsen/MCPEmails)|MCPEmails 官方托管的远程 MCP 服务器（`https://mcpemails.com/api/mcp`，Streamable HTTP，OAuth 登录或 API 密钥）：让 Claude、ChatGPT、Cursor 等客户端读取、搜索、整理、起草和发送你现有邮箱里的邮件，支持 QQ邮箱、网易163邮箱、腾讯企业邮箱、Gmail、Outlook 及任意 IMAP/SMTP 邮箱，可为每个邮箱单独开启发送前审批。AGPL-3.0 开源，IMAP/SMTP 邮箱可用 Docker 自托管；托管服务有免费版和付费套餐。|
 
 ### MCP Servers — 知识与记忆
 
