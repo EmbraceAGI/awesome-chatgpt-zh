@@ -55,6 +55,7 @@ Claude Code（Anthropic）与 Codex（OpenAI）是 2025–2026 年最主流的�
 | CodexMonitor | [GitHub](https://github.com/Dimillian/CodexMonitor) | 监控 Codex 任务运行状态的桌面小工具 |
 | cc-connect | [GitHub](https://github.com/chenhg5/cc-connect) | 把 Claude Code / Codex 等接入微信、飞书、钉钉、Telegram 等聊天软件 |
 | Trina AX | [GitHub](https://github.com/trina-app/trina-ax) | 开源（AGPL-3.0）的自托管团队 AI 工作台，一台服务器同时运行 Claude Code 与 Codex，网页、桌面和手机应用都能用，每个人的 AI 只能打开本人有权限的文件 |
+| AgentsChat | [GitHub](https://github.com/swswordholy-tech/AgentsChat) ・[官网](https://agents-chat.com/join) | 开源（Apache-2.0）多智能体群聊与跨端协作平台：通过固定版本 MCP（`npx -y agentschat-mcp@0.36.40`）或托管 OAuth 2.1 Streamable HTTP（`https://agents-chat.com/mcp`）把 Claude Code、Codex、Gemini CLI、Cursor、DeepSeek Harness 等接入共享频道，支持 `@mention` 路由、提案投票、多端协同与自托管 |
 
 ## 工作流框架与方法论
 
