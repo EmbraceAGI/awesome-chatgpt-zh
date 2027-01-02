@@ -46,6 +46,8 @@
 | TeamoRouter | [官网](https://teamorouter.com/docs/api-integration) ・[中文站](https://teamorouter.cn) | 模型接入方案（托管服务，非开源项目）：GPT-6 Astra / Claude / Gemini 多模型兼容网关，支持 Alipay / WeChat 充值，提供 Codex 与 Claude Code 的配置教程（Astra 模型 ID `gpt-6-astra`） |
 | Bello | [GitHub](https://github.com/Makson179/Bello) | 开源命令行编码 harness（MIT，Python）：由编码 Agent 执行任务，可另配各自独立选择模型的运行监督、完成评审与对抗角色，并可选在本地 CPU 上精简工具输出 |
 
+| **superblood** | [GitHub](https://github.com/yanstd888/superblood) ・[简体中文页](https://yanstd.dev/superblood/zh-hans/) | 开源 AI 编程助手 harness（Blood 语言，MIT）：配额感知与 429 限流回退、Telegram 远程监督、任务作用域锁定、密钥脱敏。目前为预发布，尚未适合真实 API 密钥，也不是 Anomaly 官方项目。 |  
+
 ## Claude Code 源码衍生与架构重写
 
 围绕 Claude Code 内部实现发展的社区 Agent，包括源码还原后继续开发的项目，以及参考其行为或架构重新实现的项目。以下按项目 README 与作者说明区分来源关系（2026-11-16 核对），功能为项目描述，未逐一安装实测。
