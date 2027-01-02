@@ -110,6 +110,7 @@ MCP（Model Context Protocol，模型上下文协议）是 Anthropic 于 2024 �
 |Frank AI Researcher MCP|[链接](https://www.hifrank.ai/mcp)|托管的远程 MCP 服务器（`https://api.hifrank.ai/mcp`，Streamable HTTP，需 OAuth 登录 Frank 账号），用于由 AI 主持、与你自己的客户进行的语音访谈，支持 50+ 种语言：在对话中起草访谈研究，并阅读访谈转写与主题归纳；也已作为 ChatGPT 应用提供。闭源商业服务，免费版每月含 60 分钟语音。|
 |Mint MCP（官方）|[链接](https://docs.mint.gg/integrations/mcp)|Mint 官方托管的远程 MCP 服务器（`https://mcp.mint.gg/mcp`，Streamable HTTP）：根据文本或参考图生成、审阅和修改 3D 模型并获取 GLB 文件；需登录 Mint 账号，生成会消耗 Credits。|
 |CorpusIQ|[链接](https://www.corpusiq.io/)|托管的远程 MCP 服务器，连接 Stripe、GA4、Shopify、QuickBooks、HubSpot 等 40+ 经营数据源，在 Claude、ChatGPT、Cursor 中用自然语言查询收入、订单、客户等数据；闭源商业服务，文档见 [GitHub](https://github.com/CorpusIQ/corpusiq-docs)。|
+|Seal GxP & FDA Regulatory MCP（官方）|[GitHub](https://github.com/opvia/seal-gxp-mcp)|Seal 官方提供的免费零鉴权远程 MCP 服务器（`https://seal.run/api/mcp`，Streamable HTTP，无需 API Key 或账号，同时支持 OpenAPI 3.1 / ChatGPT Actions 与 MIT 开源本地 stdio 桥接及 Agent Skill）：面向制药、生物科技、CDMO 与医疗器械 QA/RA/MSAT 团队，提供 40 个只读工具（471 份 FDA CRL、9,485 条 510(k)、50 家 CDMO FDA 审计档案、FY2026 QMSR Form 483、89 份 EU EudraGMDP / UK MHRA GMP 不合规报告、Warning Letters、openFDA 召回、Orange/Purple Book 以及 CPV/ELISA/生物反应器放大计算器）。全部公开只读，免费使用。|
 
 ### MCP Servers — 知识与记忆
 
